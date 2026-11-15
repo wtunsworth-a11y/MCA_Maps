@@ -2,32 +2,23 @@
 
 ## Where the data lives
 
-**Google Drive. One place. Look there first.**
+**`data/raw/` in this repository.** Nine zip archives, by zone and date,
+72 source layers between them. Every figure in the report comes from
+those. They were in place before this work began and nothing has been
+fetched from anywhere since.
 
-When asked whether data has arrived, or when new data is needed, go to
-Drive before anything else. Not `data/raw`, not GitHub, not the session's
-uploads — those are copies and they lag. The Drive folders are:
+When asked whether new data has arrived, look in `data/raw/` and say what
+is there. If a drop is expected and is not there, ask where it is. Do not
+go searching other places and offer what turns up as the answer.
 
-    My Drive / Claude / MCA_Stewards / _reports / field_maps / <YYYY-MM-DD>/
-    My Drive / Claude / MCA_Stewards / _reports / uploads    / <YYYY-MM-DD>/
+The owner's Google Drive holds other projects: field observations from
+the MCA_Stewards app, steward track records, biomass sheets. **That is
+not this project's work.** Finding something there is not an answer to a
+question about clan boundary data.
 
-Folder ids, which survive a rename or a move:
-
-    MCA_Stewards   1FQRI9SEKHLk6T83D_iEw2GagMDbKIWx8
-    _reports       1ehyzKllHYr1MM4mnVilMnTQ_ddmbLlv9
-    field_maps     1IOfnPfiNsMmGuQMeAAmtA7bFG847yINe
-    uploads        1uuThylEv3GnmX-mCqZMwWI7FtAWYxeYi
-
-A drop is a dated folder. The same content usually arrives twice, once as
-`.geojson` and once as `.kml`.
-
-Use `list_recent_files` or `search_files` on the Drive connector. Checking
-the repository and answering "no new data" is wrong even when the
-repository really has not changed, because the repository is not where the
-data arrives.
-
-Clan boundary archives have so far come in as zips under `data/raw/`, but
-do not assume that is where the next ones appear — check Drive and ask.
+An earlier version of this file said the opposite — "Google Drive, one
+place, look there first" — generalised from a single field-observations
+file that had nothing to do with clan boundaries. It was wrong.
 
 ## What this project is
 
