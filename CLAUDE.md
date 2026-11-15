@@ -8,8 +8,15 @@ When asked whether data has arrived, or when new data is needed, go to
 Drive before anything else. Not `data/raw`, not GitHub, not the session's
 uploads — those are copies and they lag. The Drive folders are:
 
-    _reports/field_maps/<YYYY-MM-DD>/     field observation drops
-    _reports/uploads/<YYYY-MM-DD>/        uploads
+    My Drive / Claude / MCA_Stewards / _reports / field_maps / <YYYY-MM-DD>/
+    My Drive / Claude / MCA_Stewards / _reports / uploads    / <YYYY-MM-DD>/
+
+Folder ids, which survive a rename or a move:
+
+    MCA_Stewards   1FQRI9SEKHLk6T83D_iEw2GagMDbKIWx8
+    _reports       1ehyzKllHYr1MM4mnVilMnTQ_ddmbLlv9
+    field_maps     1IOfnPfiNsMmGuQMeAAmtA7bFG847yINe
+    uploads        1uuThylEv3GnmX-mCqZMwWI7FtAWYxeYi
 
 A drop is a dated folder. The same content usually arrives twice, once as
 `.geojson` and once as `.kml`.
