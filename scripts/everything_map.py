@@ -300,6 +300,37 @@ def recordings(clan: str) -> list:
                         found.append(record)
                 finally:
                     os.unlink(path)
+
+    # Loose files, dropped into data/raw without a zip around them. Zone 9
+    # arrived as two GPX straight into a dated folder, and a zip-only scan
+    # reported the clan as having no recordings at all.
+    for path in sorted(dataio.RAW_DIR.rglob("*")):
+        if not path.is_file():
+            continue
+        if path.suffix.lower() not in dataio.VECTOR_SUFFIXES:
+            continue
+        if path.stem.lower() not in sources:
+            continue
+        layer = dataio.load_layer(path, to_crs=dataio.METRIC_CRS)
+        if layer is None:
+            continue
+        frame = layer.gdf
+        names = [c for c in frame.columns if c != "geometry"]
+        for position, row in frame.iterrows():
+            if row.geometry is None or row.geometry.is_empty:
+                continue
+            values = {k: row.get(k) for k in names}
+            record = {
+                "folder": path.parent.name or path.stem,
+                "file": path.name,
+                "row": position + 1,
+                "text": typed_text(values),
+                "geometry": row.geometry,
+            }
+            for key in ("steward", "Steward"):
+                if key in values:
+                    record[key] = values[key]
+            found.append(record)
     return found
 
 
