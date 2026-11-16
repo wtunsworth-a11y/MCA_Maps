@@ -893,5 +893,65 @@
     ]
    }
   ]
+ },
+ "Mahake — Zone 9": {
+  "rounds": [
+   {
+    "round": 1,
+    "ready": "2026-11-16",
+    "report_name": "Mahake",
+    "map": "output/rounds/round1/mahake_r1.png",
+    "why": [
+     "Into the report as walked. One segment, 25.47 km, 1,558.2 ha, and",
+     "nothing drawn: the boundary closes on the ground Felthy Sivori",
+     "walked, with no straight line anywhere in it.",
+     "",
+     "Two recordings over two days — 13.4 km on 30 September and 15.5 km",
+     "on 1 October — meeting at both ends. The western and northern edges",
+     "follow watercourses for long stretches.",
+     "",
+     "The first data from Zone 9. Mahake shares 4.38 km of walked boundary",
+     "with Natang in Zone 7B and overlaps it by nothing at all: two clans",
+     "either side of a zone line who walked the same edge.",
+     "",
+     "The files reached us converted to GPX, and the conversion dropped",
+     "every point's timestamp. The walking itself is intact — points about",
+     "11 m apart the whole way, with no step over 100 m — but the recording",
+     "reports a top speed of 38.3 km/h, which is not walking pace, and",
+     "without the times there is no way to find where. The original",
+     "GeoPackages would settle it."
+    ]
+   }
+  ]
+ },
+ "Tabuyai — Zone 9": {
+  "rounds": [
+   {
+    "round": 1,
+    "ready": "2026-11-16",
+    "report_name": "Tabuyai",
+    "map": "output/rounds/round1/tabuyai_r1.png",
+    "why": [
+     "Into the report as walked. One segment, 16.46 km, 897.5 ha, nothing",
+     "drawn. Max Aimasi's walk of 28 September returns to its own starting",
+     "point: the ring closes on the ground with no gap at either end.",
+     "",
+     "The eastern edge follows a creek for most of its length.",
+     "",
+     "Tabuyai and Mahake share 0.84 km of walked boundary and overlap by",
+     "0.1 ha, which is inside the 100 m allowance — two neighbours who",
+     "walked the same line and claimed none of each other's ground.",
+     "",
+     "The name is a question. The forum's list names Tabuwai in Zone 9, at",
+     "Biriri; this survey came in as Tabuyai. Same zone, one name each way",
+     "round, and nothing has been decided: the clan says whether they are",
+     "one name.",
+     "",
+     "As with Mahake, the conversion to GPX dropped every timestamp. The",
+     "spacing — a point roughly every 11 m, no step over 100 m — says the",
+     "line was walked."
+    ]
+   }
+  ]
  }
 }

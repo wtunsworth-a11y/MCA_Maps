@@ -5485,7 +5485,7 @@
   "area_ha": 1558.2,
   "basis": "walked",
   "parcels": 1,
-  "bridges": 0,
+  "bridges": null,
   "overlaps": [
    {
     "with": "Tabuyai",
@@ -5519,9 +5519,45 @@
   "join_sep_ha": 0.0,
   "join_joined_ha": 1558.2,
   "map": "Mahake_Zone_9.png",
-  "ready": null,
+  "ready": {
+   "round": 1,
+   "on": "2026-11-16",
+   "map": "output/rounds/round1/mahake_r1.png",
+   "name": "Mahake",
+   "lines_only": false,
+   "withhold_area": false,
+   "why": [
+    "Into the report as walked. One segment, 25.47 km, 1,558.2 ha, and",
+    "nothing drawn: the boundary closes on the ground Felthy Sivori",
+    "walked, with no straight line anywhere in it.",
+    "",
+    "Two recordings over two days \u2014 13.4 km on 30 September and 15.5 km",
+    "on 1 October \u2014 meeting at both ends. The western and northern edges",
+    "follow watercourses for long stretches.",
+    "",
+    "The first data from Zone 9. Mahake shares 4.38 km of walked boundary",
+    "with Natang in Zone 7B and overlaps it by nothing at all: two clans",
+    "either side of a zone line who walked the same edge.",
+    "",
+    "The files reached us converted to GPX, and the conversion dropped",
+    "every point's timestamp. The walking itself is intact \u2014 points about",
+    "11 m apart the whole way, with no step over 100 m \u2014 but the recording",
+    "reports a top speed of 38.3 km/h, which is not walking pace, and",
+    "without the times there is no way to find where. The original",
+    "GeoPackages would settle it."
+   ]
+  },
   "clan_equivalent": false,
-  "stored": null,
+  "stored": {
+   "segments": 1,
+   "walked_km": 25.47,
+   "drawn_km": 0.0,
+   "implied_km": 0.0,
+   "river_km": 0.0,
+   "area_ha": 1558.2,
+   "closed": true,
+   "written": "2026-11-16"
+  },
   "sacred": {
    "tagged": 0,
    "internal": 0,
@@ -5552,7 +5588,7 @@
    }
   ],
   "n_stewards": 1,
-  "walked_km": 16.4,
+  "walked_km": 16.46,
   "spur_km": 0.0,
   "status": "closed",
   "chains": 1,
@@ -5561,7 +5597,7 @@
   "area_ha": 897.5,
   "basis": "walked",
   "parcels": 1,
-  "bridges": 0,
+  "bridges": null,
   "overlaps": [
    {
     "with": "Mahake",
@@ -5582,9 +5618,45 @@
   "join_sep_ha": 0.0,
   "join_joined_ha": 897.5,
   "map": "Tabuyai_Zone_9.png",
-  "ready": null,
+  "ready": {
+   "round": 1,
+   "on": "2026-11-16",
+   "map": "output/rounds/round1/tabuyai_r1.png",
+   "name": "Tabuyai",
+   "lines_only": false,
+   "withhold_area": false,
+   "why": [
+    "Into the report as walked. One segment, 16.46 km, 897.5 ha, nothing",
+    "drawn. Max Aimasi's walk of 28 September returns to its own starting",
+    "point: the ring closes on the ground with no gap at either end.",
+    "",
+    "The eastern edge follows a creek for most of its length.",
+    "",
+    "Tabuyai and Mahake share 0.84 km of walked boundary and overlap by",
+    "0.1 ha, which is inside the 100 m allowance \u2014 two neighbours who",
+    "walked the same line and claimed none of each other's ground.",
+    "",
+    "The name is a question. The forum's list names Tabuwai in Zone 9, at",
+    "Biriri; this survey came in as Tabuyai. Same zone, one name each way",
+    "round, and nothing has been decided: the clan says whether they are",
+    "one name.",
+    "",
+    "As with Mahake, the conversion to GPX dropped every timestamp. The",
+    "spacing \u2014 a point roughly every 11 m, no step over 100 m \u2014 says the",
+    "line was walked."
+   ]
+  },
   "clan_equivalent": false,
-  "stored": null,
+  "stored": {
+   "segments": 1,
+   "walked_km": 16.46,
+   "drawn_km": 0.0,
+   "implied_km": 0.0,
+   "river_km": 0.0,
+   "area_ha": 897.5,
+   "closed": true,
+   "written": "2026-11-16"
+  },
   "sacred": {
    "tagged": 0,
    "internal": 0,

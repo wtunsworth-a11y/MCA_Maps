@@ -1,3 +1,27 @@
+## 1.22 — 16 November 2026
+
+* **Zone 9 opens, and both its surveys close on the walk.** Mahake
+  (Felthy Sivori) 25.47 km and 1,558.2 ha; Tabuyai (Max Aimasi) 16.46 km
+  and 897.5 ha. Both are stored boundaries of one segment each with
+  nothing drawn — the first surveys in this document whose rings close
+  with no straight line anywhere in them. 50 clans, 52 surveys.
+
+* **Mahake and Natang walked the same edge across a zone line.** 4.38 km
+  of shared boundary between Zone 9 and Zone 7B, and no overlap at all.
+  Mahake and Tabuyai share 0.84 km and overlap by 0.1 ha, inside the
+  allowance.
+
+* **Tabuyai or Tabuwai.** The forum's list names Tabuwai in Zone 9 at
+  Biriri; the survey came in as Tabuyai. Nothing is linked and the
+  question is on the clan's page.
+
+* **Both files lost their timestamps in conversion.** They reached us as
+  GPX written by GDAL from GeoPackages, and every point's time was
+  dropped. The spacing says the lines were walked — a point about every
+  11 m, no step over 100 m across 45 km — but Mahake's recording reports
+  a top speed of 38.3 km/h, and without the times there is no finding
+  where.
+
 ## 1.21 — 6 November 2026
 
 * **The forum's spellings are linked, and no figure moved.** Twenty-two
