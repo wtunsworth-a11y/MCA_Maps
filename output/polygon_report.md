@@ -1,8 +1,8 @@
 # Mapped areas and clan overlaps
 
-- **Surveyed polygons:** 6, 4,455.5 ha
+- **Surveyed polygons:** 8, 6,911.2 ha
 - **Inferred polygons:** 30, 24,705.2 ha
-- **Combined footprint:** 25,470.7 ha
+- **Combined footprint:** 27,926.3 ha
 
 ## Mapped area by zone
 
@@ -14,6 +14,7 @@
 | Zone 7A | 3 | 1260.4 |
 | Zone 7B | 9 | 4804.8 |
 | Zone 8 | 6 | 2142.5 |
+| Zone 9 | 2 | 2455.7 |
 
 ## Clan-to-clan overlaps
 
@@ -62,13 +63,15 @@ Reported twice. `shared_ha` is the exact area two clans both claim. `beyond_tol_
 | Bimkol | Darekikol | 0.5 | 1.0 | 0.1 | 0.0 | 0.0 | 0.0 | within tolerance |
 | Gariniko | Murai (Z2) | 0.5 | 0.5 | 0.3 | 0.0 | 0.0 | 0.0 | within tolerance |
 | Binunkol | Ginangi | 0.4 | 0.0 | 0.1 | 0.0 | 0.0 | 0.0 | within tolerance |
-| Manang | Sugulkol | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
 | Abuankol | Jariji | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
-| Asingi | Kasaki | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
+| Manang | Sugulkol | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
+| Mahake | Tabuyai | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
 | Binunkol | Sukandi | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
-| Gumuyude | Mungaikol | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
-| Borori | Mungaikol | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
+| Asingi | Kasaki | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
 | Ginangi | Wohukol | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
+| Borori | Mungaikol | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
+| Gumuyude | Mungaikol | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
+| Mahake | Natang | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
 
 ## Clans walking the same line
 
@@ -96,6 +99,7 @@ Where two clans' recorded lines run within 100 m of each other. This is agreemen
 | Naharaura | Pina Ora | 5.81 | 34.2 | 30.8 |
 | Binunkol | Jariji | 5.17 | 27.4 | 24.0 |
 | Juaiko | Manoko | 4.93 | 20.3 | 35.2 |
+| Mahake | Natang | 4.38 | 8.4 | 8.1 |
 | Juaiko | Sukandi | 4.21 | 17.3 | 10.6 |
 | Marang | Marijabimkol | 4.14 | 48.5 | 37.7 |
 | Binunkol | Rondi | 3.82 | 7.1 | 6.5 |
@@ -108,8 +112,8 @@ Where two clans' recorded lines run within 100 m of each other. This is agreemen
 | Manang | Murai (Z7B) | 2.71 | 37.0 | 21.9 |
 | Juaiko | Zambiko | 2.57 | 10.6 | 26.8 |
 | Giroiko | Savasi | 2.56 | 47.2 | 30.7 |
-| Gumuyude | Riribudeh | 2.35 | 6.9 | 11.6 |
 | Dusi | Gubai | 2.35 | 22.4 | 9.2 |
+| Gumuyude | Riribudeh | 2.35 | 6.9 | 11.6 |
 | Abuankol | Wohukol | 2.26 | 11.8 | 6.2 |
 | Jariji | Sugulkol | 2.17 | 4.0 | 9.1 |
 | Juaiko | Rumbi | 2.1 | 8.6 | 11.8 |
@@ -127,8 +131,8 @@ Where two clans' recorded lines run within 100 m of each other. This is agreemen
 | Kasaki | Majanko | 1.23 | 7.8 | 16.4 |
 | Manang | Sugulkol | 1.22 | 13.9 | 5.1 |
 | Murai (Z7B) | Wohukol | 1.15 | 9.3 | 1.6 |
-| Kasaki | Nituri | 1.13 | 5.7 | 2.7 |
 | Binunkol | Sugulkol | 1.13 | 6.3 | 4.4 |
+| Kasaki | Nituri | 1.13 | 5.7 | 2.7 |
 | Manoko | Zambiko | 1.12 | 9.2 | 17.4 |
 | Ginangi | Manang | 1.11 | 3.7 | 4.4 |
 | Binunkol | Marang | 1.06 | 6.0 | 12.9 |
@@ -136,6 +140,7 @@ Where two clans' recorded lines run within 100 m of each other. This is agreemen
 | Binunkol | Sukandi | 0.98 | 5.4 | 2.5 |
 | Binunkol | Murai (Z7B) | 0.92 | 5.1 | 6.6 |
 | Bujevi | Nituri | 0.89 | 10.4 | 2.1 |
+| Mahake | Tabuyai | 0.84 | 3.2 | 5.1 |
 | Asoro | Sukandi | 0.83 | 3.2 | 2.1 |
 | Manoko | Rumbi | 0.81 | 5.4 | 5.4 |
 | Binunkol | Wohukol | 0.79 | 4.5 | 0.7 |
@@ -145,10 +150,10 @@ Where two clans' recorded lines run within 100 m of each other. This is agreemen
 | Asoro | Juaiko | 0.66 | 1.2 | 2.7 |
 | Majanko | Zambiko | 0.64 | 8.5 | 8.8 |
 | Abuankol | Jariji | 0.63 | 3.3 | 1.6 |
-| Asingi | Nituri | 0.62 | 3.5 | 1.5 |
 | Gariniko | Nituri | 0.62 | 8.7 | 1.5 |
-| Nituri | Zambiko | 0.62 | 1.5 | 6.4 |
+| Asingi | Nituri | 0.62 | 3.5 | 1.5 |
 | Murai (Z2) | Nituri | 0.62 | 0.4 | 1.5 |
+| Nituri | Zambiko | 0.62 | 1.5 | 6.4 |
 | Asingi | Murai (Z2) | 0.62 | 9.6 | 7.7 |
 | Gariniko | Tuoko | 0.61 | 10.2 | 1.1 |
 | Ginangi | Sugulkol | 0.61 | 1.4 | 2.5 |
@@ -233,13 +238,15 @@ Where two clans' recorded lines run within 100 m of each other. This is agreemen
 | Bimkol / Kennedy Wosa | Darekikol / Garex Sevesi, George Kopoi | 0.5 | 1.0 | 0.1 | 0.0 | 0.0 | 0.0 | within tolerance |
 | Gariniko / Lance Sake | Murai (Z2) / Nehemiah Nindori | 0.5 | 0.5 | 0.3 | 0.0 | 0.0 | 0.0 | within tolerance |
 | Binunkol / Moses Garui | Ginangi / Job Mokondo, Joshua Mokondo | 0.4 | 0.0 | 0.1 | 0.0 | 0.0 | 0.0 | within tolerance |
-| Manang / Kelly Wahamo | Sugulkol / Chris Idua, Emmanuel Fufus | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
 | Abuankol / Peter Awako, Simeon Pasip | Jariji / Clement Viri, Newton Giwai | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
-| Asingi / Jethro Akse | Kasaki / Ananias Masua | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
+| Manang / Kelly Wahamo | Sugulkol / Chris Idua, Emmanuel Fufus | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
+| Mahake / Felthy Sivori | Tabuyai / Max Aimasi | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
 | Binunkol / Moses Garui | Sukandi / Millinton Beso, Rodney Ajinko | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
-| Gumuyude / Philip Igai | Mungaikol / Graham Ekiawa | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
-| Borori / Hagahi Semo, John Saini | Mungaikol / Graham Ekiawa | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
+| Asingi / Jethro Akse | Kasaki / Ananias Masua | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
 | Ginangi / Job Mokondo, Joshua Mokondo | Wohukol / Darline Walele, Nelson Runage | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
+| Borori / Hagahi Semo, John Saini | Mungaikol / Graham Ekiawa | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
+| Gumuyude / Philip Igai | Mungaikol / Graham Ekiawa | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
+| Mahake / Felthy Sivori | Natang / Dickson Hoe, Stafford Gidiri | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | within tolerance |
 
 ## Every polygon
 
@@ -262,6 +269,7 @@ Where two clans' recorded lines run within 100 m of each other. This is agreemen
 | Zone 2 | Juaiko | Gasper K Philip J | 1 | 1 | Juaiko — Zone 2 | implied | 24.3 | 1295.1 | 1182.5 | 4.7 | 3 | 0.67 |
 | Zone 2 | Kasaki | Ananias Masua | 1 | 1 | Kasaki — Zone 2 | implied | 15.13 | 540.8 | 63.5 | 0.4 | 0 | 0.19 |
 | Zone 8 | Madukol | Gibs Ginave | 1 | 1 | Madukol — Zone 8 | implied | 1.07 | 1.4 | 285.5 | 26.7 | 2 | 0.0 |
+| Zone 9 | Mahake | Felthy Sivori | 1 | 1 | Mahake — Zone 9 | walked | 25.47 | 1558.2 | 0.0 | 0.0 | 0 | 0.0 |
 | Zone 2 | Majanko | Gilford Amakana | 1 | 1 | Majanko — Zone 2 | walked | 7.51 | 275.8 | 0.0 | 0.0 | 0 | 0.0 |
 | Zone 7B | Manang | Kelly Wahamo | 1 | 1 | Manang — Zone 7B | implied | 7.13 | 353.0 | 1788.3 | 25.1 | 1 | 0.0 |
 | Zone 2 | Manoko | Gilford Amakana | 1 | 1 | Manoko — Zone 2 | implied | 12.15 | 118.0 | 2862.7 | 23.6 | 3 | 0.0 |
@@ -278,6 +286,7 @@ Where two clans' recorded lines run within 100 m of each other. This is agreemen
 | Zone 6 | Sahirut | Lenard Urami, Solomon Makanisa | 2 | 2 | Sahirut — Zone 6 | walked | 22.97 | 345.0 | 27.1 | 0.1 | 0 | 0.22 |
 | Zone 7B | Sugulkol | Chris Idua, Emmanuel Fufus | 2 | 2 | Sugulkol — Zone 7B | implied | 23.99 | 199.5 | 7031.7 | 29.3 | 6 | 0.0 |
 | Zone 2 | Sukandi | Millinton Beso, Rodney Ajinko | 2 | 2 | Sukandi — Zone 2 | walked | 39.69 | 1900.9 | 0.0 | 0.0 | 0 | 0.0 |
+| Zone 9 | Tabuyai | Max Aimasi | 1 | 1 | Tabuyai — Zone 9 | walked | 16.4 | 897.5 | 0.0 | 0.0 | 0 | 0.0 |
 | Zone 2 | Tuoko | Kaupa Dota, Terrence Dobija | 2 | 2 | Tuoko — Zone 2 | implied | 47.72 | 3027.2 | 15785.2 | 33.1 | 8 | 0.0 |
 | Zone 7B | Wohukol | Darline Walele, Nelson Runage | 2 | 2 | Wohukol — Zone 7B | implied | 34.91 | 513.1 | 6927.5 | 19.8 | 4 | 0.0 |
 | Zone 7B |  | Ruth Makisa | 1 | 1 | ruth_makisa_land_steward_block_1_land_boundary | implied | 6.28 | 237.4 | 1191.6 | 19.0 | 6 | 0.0 |

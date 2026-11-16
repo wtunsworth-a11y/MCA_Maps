@@ -1,6 +1,6 @@
 # Raw data profile
 
-72 layer(s), 611 features in total.
+74 layer(s), 614 features in total.
 
 ## Overview
 
@@ -12,17 +12,18 @@
 | Zone 7A | 37 | 6 |
 | Zone 7B | 79 | 18 |
 | Zone 8 | 185 | 10 |
+| Zone 9 | 3 | 2 |
 
 | Type | Features | Surveys |
 | --- | ---: | ---: |
-| Land Boundary | 594 | 69 |
+| Land Boundary | 597 | 71 |
 | Road | 13 | 1 |
 | Sacred Site | 3 | 1 |
 | Steward Block | 1 | 1 |
 
-- **Distinct clans:** 49
-- **Distinct stewards:** 70
-- **Source surveys:** 72
+- **Distinct clans:** 51
+- **Distinct stewards:** 72
+- **Source surveys:** 74
 
 ## Data quality checks
 

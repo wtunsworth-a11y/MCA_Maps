@@ -12,12 +12,12 @@ area aside.
 
 | | |
 | --- | ---: |
-| Clans with data | **48** |
-| Stewards who walked | 70 |
-| Surveys | 72 |
-| Zones | 6 (2, 3, 6, 7A, 7B, 8) |
-| Distance walked | 1,140 km |
-| **Boundary walked** | **948 km** |
+| Clans with data | **50** |
+| Stewards who walked | 72 |
+| Surveys | 74 |
+| Zones | 7 (2, 3, 6, 7A, 7B, 8, 9) |
+| Distance walked | 1,182 km |
+| **Boundary walked** | **990 km** |
 
 Boundary distance excludes surveys that are not land boundaries, and the legs
 walked in to reach a boundary and back out again.
@@ -26,12 +26,12 @@ walked in to reach a boundary and back out again.
 
 | | Areas | Hectares |
 | --- | ---: | ---: |
-| Boundary walked and closed | 6 | 4,456 |
+| Boundary walked and closed | 8 | 6,911 |
 | Closure inferred | 30 | 24,705 |
-| **Total mapped** | **36** | **29,161** |
-| Footprint, overlaps counted once | | 25,233 |
+| **Total mapped** | **38** | **31,616** |
+| Footprint, overlaps counted once | | 27,689 |
 
-**36 of 72 surveys give
+**36 of 74 surveys give
 no area at all.** Their boundaries were walked — Nituri covers 41.8 km across
 three surveys, Tuoko 47.7 km across two — but the walks do not close, and the
 gaps are too wide to bridge honestly. They appear on the map as walked lines
@@ -39,7 +39,7 @@ with no area behind them. **This is the single largest reason the mapped area
 is smaller than the ground actually covered**, and it is a survey-completion
 issue rather than a data one.
 
-**85% of the mapped area rests on an inferred closure** — the
+**78% of the mapped area rests on an inferred closure** — the
 boundary was not walked all the way round, and the gap has been bridged with a
 straight line to give an area at all. Those figures are estimates and are
 labelled as such everywhere they appear.
@@ -53,7 +53,7 @@ outline carries a long straight line, the area behind it is a guess across
 that gap, and the query on that clan's page asks for the missing stretch to be
 walked.
 
-The footprint is **11.8% of the
+The footprint is **13.0% of the
 conservation area's 213,269 ha**.
 
 ## Overlap between clans
@@ -68,11 +68,11 @@ of a boundary followed on foot, not a competing claim.
 
 | | Strict | Beyond 100 m |
 | --- | ---: | ---: |
-| Clans with a mapped area | 35 | 35 |
-| **Clans whose land overlaps another clan's** | **32 (91%)** | **29 (83%)** |
-| Clans with no overlap at all | 3 | 6 |
+| Clans with a mapped area | 37 | 37 |
+| **Clans whose land overlaps another clan's** | **32 (86%)** | **29 (78%)** |
+| Clans with no overlap at all | 5 | 8 |
 | Area claimed by more than one clan | 3,663 ha | 3,601 ha |
-| — as a share of the mapped footprint | 14.5% | 14.3% |
+| — as a share of the mapped footprint | 13.2% | 13.0% |
 
 **The allowance changes almost nothing**, which is the reason for making it:
 62 ha of the
@@ -100,7 +100,7 @@ the straight lines rather than a real competing claim. The strongest case is
 Sukandi — a fully walked, closed boundary of 1,903 ha that overlaps three
 neighbouring clans.
 
-So the headline should be read carefully: the **91%
+So the headline should be read carefully: the **86%
 figure is inflated by inferred geometry**, but overlap is not an artefact
 throughout, and it does not disappear when only walked boundaries are counted.
 
@@ -108,8 +108,8 @@ throughout, and it does not disappear when only walked boundaries are counted.
 
 The PNG Incorporated Land Group system rests on land being held by a single
 clan, undisputed. On this evidence that assumption does not describe the
-Managalas: only **3 of
-35 mapped clans** have land that no other clan also claims.
+Managalas: only **5 of
+37 mapped clans** have land that no other clan also claims.
 
 Overlaps here are not treated as errors to be reconciled. They are recorded as
 mapped, because shared and contested ground is a normal feature of the tenure —
@@ -145,9 +145,9 @@ that neither walk closed, so the area can only be bracketed.
 
 - Nothing here has been checked against an independent survey or a cadastral
   record. All verification is internal consistency.
-- 85% of the area is inferred, so area figures should be read
+- 78% of the area is inferred, so area figures should be read
   as estimates with a wide margin.
-- Only 6 of 72 surveys close into a
+- Only 8 of 74 surveys close into a
   boundary on their own; 36 yield no area
   at all.
 - The surveys span 16 months, so a boundary walked early and one walked late

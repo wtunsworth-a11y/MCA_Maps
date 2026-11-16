@@ -1,8 +1,8 @@
 # Boundary closure
 
-50 surveys, parts joined at 25 m, near-closure threshold 10%.
+52 surveys, parts joined at 25 m, near-closure threshold 10%.
 
-- **Closed polygons:** 9
+- **Closed polygons:** 11
 - **Near closure:** 7
 - **Open:** 34
 - **Fragmented:** 0
@@ -11,10 +11,10 @@
 
 | tolerance_m | closed | near | open | fragmented |
 | --- | --- | --- | --- | --- |
-| 10.0 | 1.0 | 7.0 | 42.0 | 0.0 |
-| 25.0 | 9.0 | 7.0 | 34.0 | 0.0 |
-| 50.0 | 9.0 | 6.0 | 35.0 | 0.0 |
-| 100.0 | 11.0 | 3.0 | 36.0 | 0.0 |
+| 10.0 | 2.0 | 7.0 | 43.0 | 0.0 |
+| 25.0 | 11.0 | 7.0 | 34.0 | 0.0 |
+| 50.0 | 11.0 | 6.0 | 35.0 | 0.0 |
+| 100.0 | 13.0 | 3.0 | 36.0 | 0.0 |
 
 ## Every survey
 
@@ -70,3 +70,5 @@
 | Zone 8 | Mungaikol | Graham Ekiawa | 1 | Mungaikol — Zone 8 | 8 | 14.75 | 0.0 | 1862.0 | 13.8 |  | 3 | open | 3 disconnected pieces |
 | Zone 8 | Riribudeh | Prut Buitari, Unido Ose | 2 | Riribudeh — Zone 8 | 47 | 20.37 | 0.05 | 1971.9 | 9.8 |  | 2 | near | 2 disconnected pieces |
 | Zone 8 | Uremkol | Cyprian Sirami | 1 | Uremkol — Zone 8 | 8 | 11.2 | 0.0 | 6259.1 | 58.0 |  | 4 | open | 4 disconnected pieces |
+| Zone 9 | Mahake | Felthy Sivori | 1 | Mahake — Zone 9 | 6 | 25.47 | 0.0 | 0.0 | 0.0 | 1558.2 | 1 | closed |  |
+| Zone 9 | Tabuyai | Max Aimasi | 1 | Tabuyai — Zone 9 | 15 | 16.4 | 0.0 | 0.0 | 0.0 | 897.5 | 1 | closed |  |

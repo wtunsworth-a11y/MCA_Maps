@@ -909,6 +909,32 @@
    "km": 10.01,
    "boundary_km": 10.01,
    "km_per_day": 3.34
+  },
+  {
+   "steward": "Felthy Sivori",
+   "zones": "Zone 9",
+   "clans": "Mahake",
+   "tracks": 2,
+   "days": 2,
+   "undated_tracks": 0,
+   "first": "2026-09-30",
+   "last": "2026-10-01",
+   "km": 25.47,
+   "boundary_km": 25.47,
+   "km_per_day": 12.73
+  },
+  {
+   "steward": "Max Aimasi",
+   "zones": "Zone 9",
+   "clans": "Tabuyai",
+   "tracks": 1,
+   "days": 1,
+   "undated_tracks": 0,
+   "first": "2026-09-28",
+   "last": "2026-09-28",
+   "km": 16.4,
+   "boundary_km": 16.4,
+   "km_per_day": 16.4
   }
  ],
  "days": [
@@ -1383,6 +1409,22 @@
    "date": "2026-07-09",
    "tracks": 3,
    "km": 2.04
+  },
+  {
+   "steward": "Felthy Sivori",
+   "zone": "Zone 9",
+   "clan": "Mahake",
+   "date": "2026-09-30",
+   "tracks": 1,
+   "km": 12.0
+  },
+  {
+   "steward": "Felthy Sivori",
+   "zone": "Zone 9",
+   "clan": "Mahake",
+   "date": "2026-10-01",
+   "tracks": 1,
+   "km": 13.47
   },
   {
    "steward": "Fordy Igai",
@@ -2303,6 +2345,14 @@
    "date": "2026-06-11",
    "tracks": 2,
    "km": 2.76
+  },
+  {
+   "steward": "Max Aimasi",
+   "zone": "Zone 9",
+   "clan": "Tabuyai",
+   "date": "2026-09-28",
+   "tracks": 1,
+   "km": 16.4
   },
   {
    "steward": "Max Mamo",

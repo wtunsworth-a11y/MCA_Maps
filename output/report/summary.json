@@ -1,28 +1,28 @@
 {
- "clans": 48,
+ "clans": 50,
  "blocks": 2,
- "stewards": 70,
- "surveys": 50,
- "files": 72,
- "units": 36,
- "tracks": 610,
- "walked_km": 1139.9,
- "boundary_km": 948.5,
- "surveyed_n": 6,
+ "stewards": 72,
+ "surveys": 52,
+ "files": 74,
+ "units": 38,
+ "tracks": 613,
+ "walked_km": 1181.8,
+ "boundary_km": 990.3,
+ "surveyed_n": 8,
  "inferred_n": 30,
- "surveyed_ha": 4456.0,
+ "surveyed_ha": 6911.0,
  "inferred_ha": 24705.0,
- "total_ha": 29161.0,
+ "total_ha": 31616.0,
  "bridge_km": 142.4,
- "outline_km": 594.2,
- "footprint_ha": 25233.0,
+ "outline_km": 636.1,
+ "footprint_ha": 27689.0,
  "mca_ha": 213269.0,
- "clans_mapped": 35,
- "clans_overlap": 32,
+ "clans_mapped": 37,
+ "clans_overlap": 34,
  "clans_overlap_beyond_tol": 29,
  "contested_ha": 3663.0,
  "contested_beyond_tol_ha": 3601.0,
- "overlap_pairs": 48,
+ "overlap_pairs": 50,
  "overlap_pairs_beyond_tol": 32,
  "overlap_tolerance_m": 100.0,
  "clans_multi_parcel": 11,
@@ -83,7 +83,7 @@
    "area_ha": 513.1
   }
  ],
- "shared_line_pairs": 111,
+ "shared_line_pairs": 113,
  "clans_with_field_notes": 37,
  "standing_notes": [
   "Large rivers cannot reasonably be walked. Boulders, rapids and steep drops make it physically difficult and unsafe, so a gap that follows one is not a gap anybody should be asked to close on foot.",
@@ -91,13 +91,13 @@
  ],
  "standing_notes_source": "Field advice, 23 August 2026",
  "clans_river_boundary": 1,
- "gpx_clans": 48,
+ "gpx_clans": 50,
  "gpx_gaps": 169,
  "gpx_gap_km": 264.7,
- "steward_days": 241,
- "field_days": 119,
+ "steward_days": 244,
+ "field_days": 122,
  "first_walk": "2025-02-18",
- "last_walk": "2026-08-13",
+ "last_walk": "2026-10-01",
  "zones": [
   {
    "zone": "Zone 2",
@@ -152,6 +152,15 @@
    "walked_km": 236.1,
    "boundary_km": 214.8,
    "area_ha": 2142.0
+  },
+  {
+   "zone": "Zone 9",
+   "clans": 2,
+   "stewards": 2,
+   "surveys": 2,
+   "walked_km": 41.9,
+   "boundary_km": 41.9,
+   "area_ha": 2456.0
   }
  ],
  "contested_table": [
@@ -358,7 +367,7 @@
   {
    "clan": "Natang",
    "area_ha": 1191.1,
-   "contested_ha": 40.3,
+   "contested_ha": 40.4,
    "beyond_tol_ha": 33.3,
    "pct_contested": 3.4,
    "pct_beyond_tol": 2.8
@@ -420,6 +429,14 @@
    "pct_beyond_tol": 0.0
   },
   {
+   "clan": "Mahake",
+   "area_ha": 1558.2,
+   "contested_ha": 0.2,
+   "beyond_tol_ha": 0.0,
+   "pct_contested": 0.0,
+   "pct_beyond_tol": 0.0
+  },
+  {
    "clan": "Madukol",
    "area_ha": 1.4,
    "contested_ha": 0.0,
@@ -431,6 +448,14 @@
    "clan": "Mungaikol",
    "area_ha": 337.9,
    "contested_ha": 0.0,
+   "beyond_tol_ha": 0.0,
+   "pct_contested": 0.0,
+   "pct_beyond_tol": 0.0
+  },
+  {
+   "clan": "Tabuyai",
+   "area_ha": 897.5,
+   "contested_ha": 0.1,
    "beyond_tol_ha": 0.0,
    "pct_contested": 0.0,
    "pct_beyond_tol": 0.0
@@ -889,17 +914,6 @@
    "verdict": "within tolerance"
   },
   {
-   "clan_a": "Manang",
-   "clan_b": "Sugulkol",
-   "shared_ha": 0.1,
-   "pct_of_a": 0.0,
-   "pct_of_b": 0.0,
-   "beyond_tol_ha": 0.0,
-   "beyond_tol_pct_of_a": 0.0,
-   "beyond_tol_pct_of_b": 0.0,
-   "verdict": "within tolerance"
-  },
-  {
    "clan_a": "Abuankol",
    "clan_b": "Jariji",
    "shared_ha": 0.1,
@@ -911,9 +925,20 @@
    "verdict": "within tolerance"
   },
   {
-   "clan_a": "Asingi",
-   "clan_b": "Kasaki",
-   "shared_ha": 0.0,
+   "clan_a": "Manang",
+   "clan_b": "Sugulkol",
+   "shared_ha": 0.1,
+   "pct_of_a": 0.0,
+   "pct_of_b": 0.0,
+   "beyond_tol_ha": 0.0,
+   "beyond_tol_pct_of_a": 0.0,
+   "beyond_tol_pct_of_b": 0.0,
+   "verdict": "within tolerance"
+  },
+  {
+   "clan_a": "Mahake",
+   "clan_b": "Tabuyai",
+   "shared_ha": 0.1,
    "pct_of_a": 0.0,
    "pct_of_b": 0.0,
    "beyond_tol_ha": 0.0,
@@ -933,8 +958,19 @@
    "verdict": "within tolerance"
   },
   {
-   "clan_a": "Gumuyude",
-   "clan_b": "Mungaikol",
+   "clan_a": "Asingi",
+   "clan_b": "Kasaki",
+   "shared_ha": 0.0,
+   "pct_of_a": 0.0,
+   "pct_of_b": 0.0,
+   "beyond_tol_ha": 0.0,
+   "beyond_tol_pct_of_a": 0.0,
+   "beyond_tol_pct_of_b": 0.0,
+   "verdict": "within tolerance"
+  },
+  {
+   "clan_a": "Ginangi",
+   "clan_b": "Wohukol",
    "shared_ha": 0.0,
    "pct_of_a": 0.0,
    "pct_of_b": 0.0,
@@ -955,8 +991,19 @@
    "verdict": "within tolerance"
   },
   {
-   "clan_a": "Ginangi",
-   "clan_b": "Wohukol",
+   "clan_a": "Gumuyude",
+   "clan_b": "Mungaikol",
+   "shared_ha": 0.0,
+   "pct_of_a": 0.0,
+   "pct_of_b": 0.0,
+   "beyond_tol_ha": 0.0,
+   "beyond_tol_pct_of_a": 0.0,
+   "beyond_tol_pct_of_b": 0.0,
+   "verdict": "within tolerance"
+  },
+  {
+   "clan_a": "Mahake",
+   "clan_b": "Natang",
    "shared_ha": 0.0,
    "pct_of_a": 0.0,
    "pct_of_b": 0.0,
@@ -1108,6 +1155,13 @@
    "pct_of_b": 35.2
   },
   {
+   "clan_a": "Mahake",
+   "clan_b": "Natang",
+   "shared_km": 4.38,
+   "pct_of_a": 8.4,
+   "pct_of_b": 8.1
+  },
+  {
    "clan_a": "Juaiko",
    "clan_b": "Sukandi",
    "shared_km": 4.21,
@@ -1192,18 +1246,18 @@
    "pct_of_b": 30.7
   },
   {
-   "clan_a": "Gumuyude",
-   "clan_b": "Riribudeh",
-   "shared_km": 2.35,
-   "pct_of_a": 6.9,
-   "pct_of_b": 11.6
-  },
-  {
    "clan_a": "Dusi",
    "clan_b": "Gubai",
    "shared_km": 2.35,
    "pct_of_a": 22.4,
    "pct_of_b": 9.2
+  },
+  {
+   "clan_a": "Gumuyude",
+   "clan_b": "Riribudeh",
+   "shared_km": 2.35,
+   "pct_of_a": 6.9,
+   "pct_of_b": 11.6
   },
   {
    "clan_a": "Abuankol",
@@ -1325,18 +1379,18 @@
    "pct_of_b": 1.6
   },
   {
-   "clan_a": "Kasaki",
-   "clan_b": "Nituri",
-   "shared_km": 1.13,
-   "pct_of_a": 5.7,
-   "pct_of_b": 2.7
-  },
-  {
    "clan_a": "Binunkol",
    "clan_b": "Sugulkol",
    "shared_km": 1.13,
    "pct_of_a": 6.3,
    "pct_of_b": 4.4
+  },
+  {
+   "clan_a": "Kasaki",
+   "clan_b": "Nituri",
+   "shared_km": 1.13,
+   "pct_of_a": 5.7,
+   "pct_of_b": 2.7
   },
   {
    "clan_a": "Manoko",
@@ -1386,6 +1440,13 @@
    "shared_km": 0.89,
    "pct_of_a": 10.4,
    "pct_of_b": 2.1
+  },
+  {
+   "clan_a": "Mahake",
+   "clan_b": "Tabuyai",
+   "shared_km": 0.84,
+   "pct_of_a": 3.2,
+   "pct_of_b": 5.1
   },
   {
    "clan_a": "Asoro",
@@ -1451,6 +1512,13 @@
    "pct_of_b": 1.6
   },
   {
+   "clan_a": "Gariniko",
+   "clan_b": "Nituri",
+   "shared_km": 0.62,
+   "pct_of_a": 8.7,
+   "pct_of_b": 1.5
+  },
+  {
    "clan_a": "Asingi",
    "clan_b": "Nituri",
    "shared_km": 0.62,
@@ -1458,10 +1526,10 @@
    "pct_of_b": 1.5
   },
   {
-   "clan_a": "Gariniko",
+   "clan_a": "Murai (Z2)",
    "clan_b": "Nituri",
    "shared_km": 0.62,
-   "pct_of_a": 8.7,
+   "pct_of_a": 0.4,
    "pct_of_b": 1.5
   },
   {
@@ -1470,13 +1538,6 @@
    "shared_km": 0.62,
    "pct_of_a": 1.5,
    "pct_of_b": 6.4
-  },
-  {
-   "clan_a": "Murai (Z2)",
-   "clan_b": "Nituri",
-   "shared_km": 0.62,
-   "pct_of_a": 0.4,
-   "pct_of_b": 1.5
   },
   {
    "clan_a": "Asingi",
@@ -1749,8 +1810,8 @@
   "source": "MCA_Clans_by_Zone_v4.docx \u2014 Kiara Combined Forum, 30 and 31 October 2026",
   "received": "2026-11-05",
   "on_roster": 185,
-  "mapped": 43,
-  "awaiting": 142,
+  "mapped": 44,
+  "awaiting": 141,
   "zones": [
    {
     "zone": "Zone 1",
@@ -1809,8 +1870,8 @@
    {
     "zone": "Zone 9",
     "on_roster": 13,
-    "mapped": 0,
-    "awaiting": 13
+    "mapped": 1,
+    "awaiting": 12
    },
    {
     "zone": "Zone 10",
@@ -2462,11 +2523,6 @@
    },
    {
     "zone": "Zone 9",
-    "clan": "Mahake",
-    "village": "Biriri"
-   },
-   {
-    "zone": "Zone 9",
     "clan": "Mo-oni",
     "village": "Toma"
    },
@@ -2875,6 +2931,14 @@
     "units": [
      "Uremkol \u2014 Zone 8"
     ]
+   },
+   {
+    "zone": "Zone 9",
+    "clan": "Mahake",
+    "village": "Biriri",
+    "units": [
+     "Mahake \u2014 Zone 9"
+    ]
    }
   ],
   "unmatched": [
@@ -2907,6 +2971,11 @@
     "clan": "Rumbi",
     "zone": "Zone 2",
     "unit": "Rumbi \u2014 Zone 2"
+   },
+   {
+    "clan": "Tabuyai",
+    "zone": "Zone 9",
+    "unit": "Tabuyai \u2014 Zone 9"
    }
   ],
   "sub_clans": [
@@ -3012,6 +3081,17 @@
     "same_zone": true,
     "roster_taken": [],
     "score": 0.625
+   },
+   {
+    "survey": "Tabuyai \u2014 Zone 9",
+    "survey_clan": "Tabuyai",
+    "survey_zone": "Zone 9",
+    "roster_clan": "Tabuwai",
+    "roster_zone": "Zone 9",
+    "village": "Biriri",
+    "same_zone": true,
+    "roster_taken": [],
+    "score": 0.857
    }
   ],
   "links": 25,

@@ -1024,22 +1024,22 @@
     "pct": 2.1
    },
    {
-    "with": "Asingi",
-    "km": 0.62,
-    "pct": 1.5
-   },
-   {
     "with": "Gariniko",
     "km": 0.62,
     "pct": 1.5
    },
    {
-    "with": "Zambiko",
+    "with": "Asingi",
     "km": 0.62,
     "pct": 1.5
    },
    {
     "with": "Murai (Z2)",
+    "km": 0.62,
+    "pct": 1.5
+   },
+   {
+    "with": "Zambiko",
     "km": 0.62,
     "pct": 1.5
    }
@@ -4364,6 +4364,14 @@
     "beyond_tol_ha": 1.9,
     "beyond_tol_pct": 0.2,
     "verdict": "overlap"
+   },
+   {
+    "with": "Mahake",
+    "ha": 0.0,
+    "pct": 0.0,
+    "beyond_tol_ha": 0.0,
+    "beyond_tol_pct": 0.0,
+    "verdict": "within tolerance"
    }
   ],
   "shared_lines": [
@@ -4376,6 +4384,11 @@
     "with": "Wohukol",
     "km": 8.77,
     "pct": 16.0
+   },
+   {
+    "with": "Mahake",
+    "km": 4.38,
+    "pct": 8.1
    },
    {
     "with": "Sugulkol",
@@ -5445,6 +5458,145 @@
   "gpx": "Uremkol_Zone_8.gpx",
   "gpx_gaps": 3,
   "lines_only": true,
+  "withhold_area": false
+ },
+ {
+  "unit": "Mahake \u2014 Zone 9",
+  "clan": "Mahake",
+  "zone": "Zone 9",
+  "stewards": [
+   {
+    "steward": "Felthy Sivori",
+    "tracks": 2,
+    "km": 25.47,
+    "days": 2,
+    "first": "2026-09-30",
+    "last": "2026-10-01",
+    "type": "Land Boundary"
+   }
+  ],
+  "n_stewards": 1,
+  "walked_km": 25.47,
+  "spur_km": 0.0,
+  "status": "closed",
+  "chains": 1,
+  "gap_km": 0.0,
+  "gap_pct": 0.0,
+  "area_ha": 1558.2,
+  "basis": "walked",
+  "parcels": 1,
+  "bridges": 0,
+  "overlaps": [
+   {
+    "with": "Tabuyai",
+    "ha": 0.1,
+    "pct": 0.0,
+    "beyond_tol_ha": 0.0,
+    "beyond_tol_pct": 0.0,
+    "verdict": "within tolerance"
+   },
+   {
+    "with": "Natang",
+    "ha": 0.0,
+    "pct": 0.0,
+    "beyond_tol_ha": 0.0,
+    "beyond_tol_pct": 0.0,
+    "verdict": "within tolerance"
+   }
+  ],
+  "shared_lines": [
+   {
+    "with": "Natang",
+    "km": 4.38,
+    "pct": 8.4
+   },
+   {
+    "with": "Tabuyai",
+    "km": 0.84,
+    "pct": 3.2
+   }
+  ],
+  "join_sep_ha": 0.0,
+  "join_joined_ha": 1558.2,
+  "map": "Mahake_Zone_9.png",
+  "ready": null,
+  "clan_equivalent": false,
+  "stored": null,
+  "sacred": {
+   "tagged": 0,
+   "internal": 0,
+   "internal_ha": 0.0,
+   "named": []
+  },
+  "field_notes": [],
+  "field_source": null,
+  "river_boundary": false,
+  "gpx": "Mahake_Zone_9.gpx",
+  "gpx_gaps": 0,
+  "lines_only": false,
+  "withhold_area": false
+ },
+ {
+  "unit": "Tabuyai \u2014 Zone 9",
+  "clan": "Tabuyai",
+  "zone": "Zone 9",
+  "stewards": [
+   {
+    "steward": "Max Aimasi",
+    "tracks": 1,
+    "km": 16.4,
+    "days": 1,
+    "first": "2026-09-28",
+    "last": "2026-09-28",
+    "type": "Land Boundary"
+   }
+  ],
+  "n_stewards": 1,
+  "walked_km": 16.4,
+  "spur_km": 0.0,
+  "status": "closed",
+  "chains": 1,
+  "gap_km": 0.0,
+  "gap_pct": 0.0,
+  "area_ha": 897.5,
+  "basis": "walked",
+  "parcels": 1,
+  "bridges": 0,
+  "overlaps": [
+   {
+    "with": "Mahake",
+    "ha": 0.1,
+    "pct": 0.0,
+    "beyond_tol_ha": 0.0,
+    "beyond_tol_pct": 0.0,
+    "verdict": "within tolerance"
+   }
+  ],
+  "shared_lines": [
+   {
+    "with": "Mahake",
+    "km": 0.84,
+    "pct": 5.1
+   }
+  ],
+  "join_sep_ha": 0.0,
+  "join_joined_ha": 897.5,
+  "map": "Tabuyai_Zone_9.png",
+  "ready": null,
+  "clan_equivalent": false,
+  "stored": null,
+  "sacred": {
+   "tagged": 0,
+   "internal": 0,
+   "internal_ha": 0.0,
+   "named": []
+  },
+  "field_notes": [],
+  "field_source": null,
+  "river_boundary": false,
+  "gpx": "Tabuyai_Zone_9.gpx",
+  "gpx_gaps": 0,
+  "lines_only": false,
   "withhold_area": false
  }
 ]

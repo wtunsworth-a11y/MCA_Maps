@@ -1,6 +1,6 @@
 # Who walked, and when
 
-70 stewards, 241 steward-days between 2025-02-18 and 2026-08-13.
+72 stewards, 244 steward-days between 2025-02-18 and 2026-10-01.
 
 Dates are taken from the GPS record, not from file names.
 
@@ -78,6 +78,8 @@ Dates are taken from the GPS record, not from file names.
 | Philip Igai | Zone 8 | Gumuyude | 6 | 6 | 0 | 2025-05-19 | 2025-06-04 | 16.79 | 16.79 | 2.8 |
 | Prut Buitari | Zone 8 | Riribudeh | 7 | 3 | 0 | 2025-07-15 | 2025-07-23 | 10.37 | 10.37 | 3.46 |
 | Unido Ose | Zone 8 | Riribudeh | 28 | 3 | 0 | 2025-07-15 | 2025-07-23 | 10.01 | 10.01 | 3.34 |
+| Felthy Sivori | Zone 9 | Mahake | 2 | 2 | 0 | 2026-09-30 | 2026-10-01 | 25.47 | 25.47 | 12.73 |
+| Max Aimasi | Zone 9 | Tabuyai | 1 | 1 | 0 | 2026-09-28 | 2026-09-28 | 16.4 | 16.4 | 16.4 |
 
 ## Tracks crediting a different steward
 
@@ -153,6 +155,8 @@ The steward comes from the file name, which for most surveys is the only place i
 | Fabian Justin | Zone 6 | Mariura | 2026-07-03 | 3 | 3.33 |
 | Fabian Justin | Zone 6 | Mariura | 2026-07-04 | 1 | 0.01 |
 | Fabian Justin | Zone 6 | Mariura | 2026-07-09 | 3 | 2.04 |
+| Felthy Sivori | Zone 9 | Mahake | 2026-09-30 | 1 | 12.0 |
+| Felthy Sivori | Zone 9 | Mahake | 2026-10-01 | 1 | 13.47 |
 | Fordy Igai | Zone 8 | Gubai | 2025-05-22 | 15 | 31.23 |
 | Fordy Igai | Zone 8 | Gubai | 2025-06-03 | 5 | 11.46 |
 | Garex Sevesi | Zone 7A | Darekikol | 2026-05-25 | 1 | 0.12 |
@@ -268,6 +272,7 @@ The steward comes from the file name, which for most surveys is the only place i
 | Livingstone Nisavora | Zone 6 | Mariura | 2026-07-04 | 1 | 0.01 |
 | Livingstone Nisavora | Zone 6 | Mariura | 2026-07-09 | 3 | 2.04 |
 | Mark Samba | Zone 3 | Giroiko | 2026-06-11 | 2 | 2.76 |
+| Max Aimasi | Zone 9 | Tabuyai | 2026-09-28 | 1 | 16.4 |
 | Max Mamo | Zone 8 | Dusi | 2025-06-05 | 23 | 20.02 |
 | Max Mamo | Zone 8 | Dusi | 2025-06-12 | 21 | 7.8 |
 | Max Mamo | Zone 8 | Dusi | 2025-06-19 | 8 | 5.13 |

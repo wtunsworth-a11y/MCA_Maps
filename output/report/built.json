@@ -103,5 +103,12 @@
   "units": 36,
   "boundary_km": 948.5,
   "last_walk": "2026-08-13"
+ },
+ "1.21_2026-11-16": {
+  "clans": 50,
+  "surveys": 52,
+  "units": 38,
+  "boundary_km": 990.3,
+  "last_walk": "2026-10-01"
  }
 }

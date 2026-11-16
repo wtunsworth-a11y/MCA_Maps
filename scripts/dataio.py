@@ -172,6 +172,22 @@ def load_layer(path: Path, lat_col: str | None = None, lon_col: str | None = Non
             gdf = gpd.read_file(path)
         except Exception:
             return None  # a plain JSON sidecar, not GeoJSON
+    elif suffix == ".gpx":
+        # A GPX holds five layers and the reader takes the first, which is
+        # `waypoints` and is usually empty. The walking is in `tracks`.
+        # Without this a steward's GPX reads as nothing at all, and the
+        # file goes through the whole pipeline contributing no line.
+        gdf = None
+        for gpx_layer in ("tracks", "routes"):
+            try:
+                found = gpd.read_file(path, layer=gpx_layer)
+            except Exception:
+                continue
+            if found is not None and not found.empty:
+                gdf = found
+                break
+        if gdf is None:
+            return None
     else:
         try:
             gdf = gpd.read_file(path)
