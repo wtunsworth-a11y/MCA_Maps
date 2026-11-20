@@ -7,18 +7,27 @@
 those. They were in place before this work began and nothing has been
 fetched from anywhere since.
 
-When asked whether new data has arrived, look in `data/raw/` and say what
-is there. If a drop is expected and is not there, ask where it is. Do not
-go searching other places and offer what turns up as the answer.
+Data has reached this work two ways, and only these two:
 
-The owner's Google Drive holds other projects: field observations from
-the MCA_Stewards app, steward track records, biomass sheets. **That is
-not this project's work.** Finding something there is not an answer to a
-question about clan boundary data.
+* the nine archives, already in `data/raw/` before any of it began;
+* files uploaded straight into the conversation — the Zone 9 GPX on
+  16 November, the forum's clan list on 5 November.
 
-An earlier version of this file said the opposite — "Google Drive, one
-place, look there first" — generalised from a single field-observations
-file that had nothing to do with clan boundaries. It was wrong.
+**There is no Drive folder for this project.** Not one that has been
+identified. When asked whether new data has arrived, look in `data/raw/`,
+say what is there, and if a drop is expected and is not there, **ask**.
+
+**Do not go looking in Google Drive.** Every folder guessed from a likely
+name has turned out to be another project's: `MCA_Stewards/_reports/
+field_maps` holds field observations from the stewards' app;
+`MCA_Tracks` holds Russell Muraba's track records and coordinates of
+schools, churches and creeks. Both were offered as answers to "has any
+data arrived" and both were wrong. A folder whose name mentions clans,
+zones or boundaries is not thereby this project's folder.
+
+Two earlier versions of this file got this wrong in opposite directions —
+first "Google Drive, one place, look there first", then a ban on looking
+anywhere at all. The rule is simpler: `data/raw/`, and ask.
 
 ## What this project is
 
