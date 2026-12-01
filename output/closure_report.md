@@ -1,20 +1,20 @@
 # Boundary closure
 
-52 surveys, parts joined at 25 m, near-closure threshold 10%.
+53 surveys, parts joined at 25 m, near-closure threshold 10%.
 
 - **Closed polygons:** 11
 - **Near closure:** 7
-- **Open:** 34
+- **Open:** 35
 - **Fragmented:** 0
 
 ## Sensitivity to joining tolerance
 
 | tolerance_m | closed | near | open | fragmented |
 | --- | --- | --- | --- | --- |
-| 10.0 | 2.0 | 7.0 | 43.0 | 0.0 |
-| 25.0 | 11.0 | 7.0 | 34.0 | 0.0 |
-| 50.0 | 11.0 | 6.0 | 35.0 | 0.0 |
-| 100.0 | 13.0 | 3.0 | 36.0 | 0.0 |
+| 10.0 | 2.0 | 7.0 | 44.0 | 0.0 |
+| 25.0 | 11.0 | 7.0 | 35.0 | 0.0 |
+| 50.0 | 11.0 | 6.0 | 36.0 | 0.0 |
+| 100.0 | 13.0 | 3.0 | 37.0 | 0.0 |
 
 ## Every survey
 
@@ -53,6 +53,7 @@
 | Zone 7B |  | Ruth Makisa | 1 | ruth_makisa_land_steward_block_1_land_boundary | 28 | 6.28 | 0.0 | 1191.6 | 20.6 |  | 6 | open | 6 disconnected pieces |
 | Zone 7B | Abuankol | Peter Awako, Simeon Pasip | 2 | Abuankol — Zone 7B | 44 | 19.11 | 0.0 | 4373.0 | 25.4 |  | 7 | open | 7 disconnected pieces |
 | Zone 7B | Binunkol | Moses Garui | 1 | Binunkol — Zone 7B | 45 | 17.81 | 0.0 | 6412.9 | 40.0 |  | 19 | open | 19 disconnected pieces |
+| Zone 7B | Buatarat | Ishmael Georgeking | 1 | Buatarat — Zone 7B | 19 | 20.11 | 0.0 | 8082.8 | 43.1 |  | 8 | open | 8 disconnected pieces |
 | Zone 7B | Ginangi | Job Mokondo, Joshua Mokondo | 2 | Ginangi — Zone 7B | 45 | 36.73 | 0.0 | 10564.1 | 31.3 |  | 7 | open | 7 disconnected pieces |
 | Zone 7B | Jariji | Clement Viri, Newton Giwai | 2 | Jariji — Zone 7B | 73 | 27.47 | 0.0 | 9675.5 | 66.4 |  | 6 | open | 6 disconnected pieces |
 | Zone 7B | Manang | Kelly Wahamo | 1 | Manang — Zone 7B | 2 | 7.13 | 0.0 | 1788.3 | 25.1 |  | 1 | open |  |

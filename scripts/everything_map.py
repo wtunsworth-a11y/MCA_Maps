@@ -253,6 +253,25 @@ def source_files(clan: str) -> set:
     return {str(v).lower() for v in want.source_name if str(v) != "nan"}
 
 
+def newest_drop() -> str | None:
+    """The most recent drop in data/raw, by the name it arrived under.
+
+    A drop is one archive or one dated folder. Knowing which is newest
+    lets a clan's map show what has just come in against what was
+    already there, which is the question when a clan walks again.
+    """
+    best, when = None, -1.0
+    for path in dataio.RAW_DIR.iterdir():
+        if path.name.startswith(".") or path.name == "README.md":
+            continue
+        if path.is_file() and path.suffix.lower() != ".zip":
+            continue
+        stamp = path.stat().st_mtime
+        if stamp > when:
+            best, when = (path.stem if path.is_file() else path.name), stamp
+    return best
+
+
 def recordings(clan: str) -> list:
     """Every feature in every raw archive belonging to this clan."""
     sources = source_files(clan)
@@ -288,6 +307,7 @@ def recordings(clan: str) -> list:
                         values = {k: row.get(k) for k in names}
                         record = {
                             "folder": folder,
+                            "drop": archive.stem,
                             "file": Path(member).name,
                             "row": position + 1,
                             "text": typed_text(values),
@@ -322,6 +342,7 @@ def recordings(clan: str) -> list:
             values = {k: row.get(k) for k in names}
             record = {
                 "folder": path.parent.name or path.stem,
+                "drop": path.relative_to(dataio.RAW_DIR).parts[0],
                 "file": path.name,
                 "row": position + 1,
                 "text": typed_text(values),
@@ -741,12 +762,23 @@ def main(argv: list[str] | None = None) -> int:
     colours = {name: palette[i % len(palette)]
                for i, name in enumerate(walkers)}
 
+    # Anything from the newest drop is drawn over a pale halo, so a clan
+    # that has walked again can be read against what was already here
+    # without putting the new work on a map of its own.
+    latest = newest_drop()
+    # Counted over both: a short recording is classified as a place
+    # rather than a line, and Buatarat's whole survey is four of them.
+    fresh = sum(1 for row in lines + sites if row.get("drop") == latest)
     for row in lines:
         geometry = row["geometry"]
+        new_in = fresh and row.get("drop") == latest
         for part in (geometry.geoms if hasattr(geometry, "geoms")
                      else [geometry]):
+            if new_in:
+                axis.plot(*part.xy, color="#fde047", lw=6.5, zorder=3,
+                          alpha=0.95, solid_capstyle="round")
             axis.plot(*part.xy, color=colours.get(who(row), "#1f2937"),
-                      lw=1.9, zorder=4, alpha=0.85)
+                      lw=2.4 if new_in else 1.9, zorder=4, alpha=0.85)
 
     for row in flagged:
         geometry = row["geometry"]
@@ -771,10 +803,14 @@ def main(argv: list[str] | None = None) -> int:
         # steward walking: 452 m at garegummara hill was being drawn as
         # one point with nothing under it, so a stretch of Dusi's walk
         # looked like bare ground.
+        new_in = fresh and row.get("drop") == latest
         for part in (geometry.geoms if hasattr(geometry, "geoms")
                      else [geometry]):
+            if new_in:
+                axis.plot(*part.xy, color="#fde047", lw=6.5, zorder=3,
+                          alpha=0.95, solid_capstyle="round")
             axis.plot(*part.xy, color=colours.get(who(row), "#1f2937"),
-                      lw=1.9, zorder=4, alpha=0.85)
+                      lw=2.4 if new_in else 1.9, zorder=4, alpha=0.85)
         spot = geometry.interpolate(0.5, normalized=True)
         axis.plot(spot.x, spot.y, "o", ms=9, mfc=colour, mec="white",
                   mew=1.4, zorder=8)
@@ -818,6 +854,11 @@ def main(argv: list[str] | None = None) -> int:
                   f"far ({built['basis']})"))
     handles += [Line2D([0], [0], color=colours[name], lw=1.9, label=name)
                 for name in walkers]
+    if fresh:
+        handles.append(Line2D(
+            [0], [0], color="#fde047", lw=6.5,
+            label=f"New in this drop — {fresh} recording"
+                  f"{'' if fresh == 1 else 's'} ({latest})"))
     def walked_share(segment):
         if not segment.length:
             return 0.0

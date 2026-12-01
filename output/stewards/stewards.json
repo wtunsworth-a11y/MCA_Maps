@@ -625,6 +625,19 @@
    "km_per_day": 4.13
   },
   {
+   "steward": "Ishmael Georgeking",
+   "zones": "Zone 7B",
+   "clans": "Buatarat",
+   "tracks": 4,
+   "days": 4,
+   "undated_tracks": 0,
+   "first": "2026-09-15",
+   "last": "2026-10-03",
+   "km": 20.11,
+   "boundary_km": 20.11,
+   "km_per_day": 5.03
+  },
+  {
    "steward": "James Iroti",
    "zones": "Zone 7B",
    "clans": "Murai (Z7B)",
@@ -1849,6 +1862,38 @@
    "date": "2026-06-15",
    "tracks": 2,
    "km": 5.87
+  },
+  {
+   "steward": "Ishmael Georgeking",
+   "zone": "Zone 7B",
+   "clan": "Buatarat",
+   "date": "2026-09-15",
+   "tracks": 1,
+   "km": 7.72
+  },
+  {
+   "steward": "Ishmael Georgeking",
+   "zone": "Zone 7B",
+   "clan": "Buatarat",
+   "date": "2026-09-18",
+   "tracks": 1,
+   "km": 3.25
+  },
+  {
+   "steward": "Ishmael Georgeking",
+   "zone": "Zone 7B",
+   "clan": "Buatarat",
+   "date": "2026-09-25",
+   "tracks": 1,
+   "km": 5.35
+  },
+  {
+   "steward": "Ishmael Georgeking",
+   "zone": "Zone 7B",
+   "clan": "Buatarat",
+   "date": "2026-10-03",
+   "tracks": 1,
+   "km": 3.79
   },
   {
    "steward": "James Iroti",

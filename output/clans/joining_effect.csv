@@ -1,16 +1,16 @@
 clan,zone,stewards,walked_km,separate_ha,joined_ha,change_ha,neighbours,alongside,map
 Bujevi,Zone 2,1,5.76,0.0,0.0,0.0,0,Nituri,Bujevi_Zone_2.png
-Gumuri,Zone 3,2,6.79,0.0,0.0,0.0,0,Rondi,Gumuri_Zone_3.png
-Duribip,Zone 8,1,4.46,0.0,0.0,0.0,0,,Duribip_Zone_8.png
 Deari,Zone 3,2,13.09,0.0,0.0,0.0,0,Nui,Deari_Zone_3.png
-Murai (Z7B),Zone 7B,1,12.35,0.0,0.0,0.0,0,"Abuankol, Binunkol, Ginangi, Manang, Marang, Marijabimkol, Sugulkol",Murai_Z7B_Zone_7B.png
-Marijabimkol,Zone 7B,1,10.97,0.0,0.0,0.0,0,"Marang, Murai (Z7B)",Marijabimkol_Zone_7B.png
+Duribip,Zone 8,1,4.46,0.0,0.0,0.0,0,,Duribip_Zone_8.png
+Gumuri,Zone 3,2,6.79,0.0,0.0,0.0,0,Rondi,Gumuri_Zone_3.png
 Marang,Zone 7B,1,8.27,0.0,0.0,0.0,0,"Binunkol, Manang, Marijabimkol, Murai (Z7B)",Marang_Zone_7B.png
+Marijabimkol,Zone 7B,1,10.97,0.0,0.0,0.0,0,"Marang, Murai (Z7B)",Marijabimkol_Zone_7B.png
 Nui,Zone 3,2,23.42,0.0,0.0,0.0,0,Deari,Nui_Zone_3.png
+Murai (Z7B),Zone 7B,1,12.35,0.0,0.0,0.0,0,"Abuankol, Binunkol, Ginangi, Manang, Marang, Marijabimkol, Sugulkol",Murai_Z7B_Zone_7B.png
 Rumbi,Zone 2,1,15.07,0.0,0.0,0.0,0,"Juaiko, Rondi, Sukandi",Rumbi_Zone_2.png
-Savasi,Zone 3,1,4.03,0.0,0.0,0.0,0,Giroiko,Savasi_Zone_3.png
 Zambiko,Zone 2,1,5.67,0.0,0.0,0.0,0,"Gariniko, Juaiko, Majanko, Manoko, Nituri",Zambiko_Zone_2.png
 Uremkol,Zone 8,1,11.2,0.0,0.0,0.0,0,"Gumuyude, Mungaikol",Uremkol_Zone_8.png
+Savasi,Zone 3,1,4.03,0.0,0.0,0.0,0,Giroiko,Savasi_Zone_3.png
 Nupa Ora,Zone 6,1,4.94,0.0,0.0,0.0,0,Manuvoora,Nupa_Ora_Zone_6.png
 Madukol,Zone 8,1,1.07,0.0,1.4,1.4,0,,Madukol_Zone_8.png
 Giroiko,Zone 3,2,5.43,0.0,9.5,9.5,0,Savasi,Giroiko_Zone_3.png
@@ -26,8 +26,9 @@ Mariura,Zone 6,2,33.71,0.0,299.9,299.9,3,"Borori, Naharaura",Mariura_Zone_6.png
 Mungaikol,Zone 8,1,14.75,0.0,337.9,337.9,2,"Gumuyude, Uremkol",Mungaikol_Zone_8.png
 Sahirut,Zone 6,2,22.97,0.0,345.0,345.0,3,"Manuvoora, Pina Ora",Sahirut_Zone_6.png
 Manang,Zone 7B,1,7.13,0.0,353.0,353.0,2,"Ginangi, Marang, Murai (Z7B), Sugulkol",Manang_Zone_7B.png
-Abuankol,Zone 7B,2,19.11,0.0,358.3,358.3,4,"Murai (Z7B), Natang, Sugulkol, Wohukol",Abuankol_Zone_7B.png
-Ginangi,Zone 7B,2,36.73,0.0,382.5,382.5,3,,Ginangi_Zone_7B.png
+Abuankol,Zone 7B,2,19.11,0.0,358.3,358.3,4,"Buatarat, Murai (Z7B), Natang, Sugulkol, Wohukol",Abuankol_Zone_7B.png
+Buatarat,Zone 7B,1,20.11,0.0,369.3,369.3,0,Ginangi,Buatarat_Zone_7B.png
+Ginangi,Zone 7B,2,36.73,0.0,382.5,382.5,3,Buatarat,Ginangi_Zone_7B.png
 Riribudeh,Zone 8,2,20.37,0.0,396.6,396.6,2,"Dusi, Gumuyude",Riribudeh_Zone_8.png
 Gubai,Zone 8,2,134.54,0.0,497.1,497.1,1,Dusi,Gubai_Zone_8.png
 Wohukol,Zone 7B,2,34.91,0.0,513.1,513.1,6,"Abuankol, Jariji, Natang, Sugulkol",Wohukol_Zone_7B.png

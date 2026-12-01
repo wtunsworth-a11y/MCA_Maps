@@ -1,6 +1,6 @@
 # Who walked, and when
 
-72 stewards, 244 steward-days between 2025-02-18 and 2026-10-01.
+73 stewards, 248 steward-days between 2025-02-18 and 2026-10-03.
 
 Dates are taken from the GPS record, not from file names.
 
@@ -56,6 +56,7 @@ Dates are taken from the GPS record, not from file names.
 | Dickson Hoe | Zone 7B | Natang | 4 | 3 | 0 | 2025-11-06 | 2026-02-16 | 30.75 | 30.75 | 10.25 |
 | Emmanuel Fufus | Zone 7B | Sugulkol | 6 | 6 | 0 | 2025-11-06 | 2026-03-02 | 13.43 | 13.43 | 2.24 |
 | Henry Manderi | Zone 7B | Marang | 2 | 2 | 0 | 2026-06-05 | 2026-06-06 | 8.27 | 8.27 | 4.13 |
+| Ishmael Georgeking | Zone 7B | Buatarat | 4 | 4 | 0 | 2026-09-15 | 2026-10-03 | 20.11 | 20.11 | 5.03 |
 | James Iroti | Zone 7B | Murai (Z7B) | 8 | 6 | 0 | 2025-10-21 | 2026-03-11 | 12.35 | 12.35 | 2.06 |
 | Japhet Nagura | Zone 7B | Marijabimkol | 7 | 4 | 0 | 2025-10-21 | 2025-11-05 | 10.97 | 10.97 | 2.74 |
 | Job Mokondo | Zone 7B | Ginangi | 7 | 3 | 0 | 2026-05-23 | 2026-06-22 | 21.83 | 21.83 | 7.28 |
@@ -210,6 +211,10 @@ The steward comes from the file name, which for most surveys is the only place i
 | Humphrey Poto | Zone 2 | Rondi | 2025-04-29 | 4 | 3.77 |
 | Iman Nakina | Zone 3 | Nui | 2026-06-09 | 2 | 6.1 |
 | Iman Nakina | Zone 3 | Nui | 2026-06-15 | 2 | 5.87 |
+| Ishmael Georgeking | Zone 7B | Buatarat | 2026-09-15 | 1 | 7.72 |
+| Ishmael Georgeking | Zone 7B | Buatarat | 2026-09-18 | 1 | 3.25 |
+| Ishmael Georgeking | Zone 7B | Buatarat | 2026-09-25 | 1 | 5.35 |
+| Ishmael Georgeking | Zone 7B | Buatarat | 2026-10-03 | 1 | 3.79 |
 | James Iroti | Zone 7B | Murai (Z7B) | 2025-10-21 | 2 | 0.06 |
 | James Iroti | Zone 7B | Murai (Z7B) | 2025-10-25 | 1 | 0.02 |
 | James Iroti | Zone 7B | Murai (Z7B) | 2025-10-28 | 2 | 1.0 |

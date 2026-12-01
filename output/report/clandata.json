@@ -1024,12 +1024,12 @@
     "pct": 2.1
    },
    {
-    "with": "Gariniko",
+    "with": "Asingi",
     "km": 0.62,
     "pct": 1.5
    },
    {
-    "with": "Asingi",
+    "with": "Gariniko",
     "km": 0.62,
     "pct": 1.5
    },
@@ -1682,12 +1682,12 @@
     "pct": 6.4
    },
    {
-    "with": "Murai (Z2)",
+    "with": "Tuoko",
     "km": 0.36,
     "pct": 6.4
    },
    {
-    "with": "Tuoko",
+    "with": "Murai (Z2)",
     "km": 0.36,
     "pct": 6.4
    },
@@ -3266,6 +3266,11 @@
     "pct": 6.5
    },
    {
+    "with": "Buatarat",
+    "km": 1.1,
+    "pct": 3.5
+   },
+   {
     "with": "Jariji",
     "km": 0.63,
     "pct": 3.3
@@ -3483,12 +3488,12 @@
     "pct": 2.2
    },
    {
-    "with": "Deari",
+    "with": "Nui",
     "km": 0.19,
     "pct": 1.0
    },
    {
-    "with": "Nui",
+    "with": "Deari",
     "km": 0.19,
     "pct": 1.0
    }
@@ -3538,6 +3543,70 @@
   "river_boundary": false,
   "gpx": "Binunkol_Zone_7B.gpx",
   "gpx_gaps": 15,
+  "lines_only": false,
+  "withhold_area": false
+ },
+ {
+  "unit": "Buatarat \u2014 Zone 7B",
+  "clan": "Buatarat",
+  "zone": "Zone 7B",
+  "stewards": [
+   {
+    "steward": "Ishmael Georgeking",
+    "tracks": 4,
+    "km": 20.11,
+    "days": 4,
+    "first": "2026-09-15",
+    "last": "2026-10-03",
+    "type": "Land Boundary"
+   }
+  ],
+  "n_stewards": 1,
+  "walked_km": 20.11,
+  "spur_km": 4.32,
+  "status": "open",
+  "chains": 8,
+  "gap_km": 8.08,
+  "gap_pct": 43.1,
+  "area_ha": 369.3,
+  "basis": "implied",
+  "parcels": 2,
+  "bridges": 8,
+  "overlaps": [],
+  "shared_lines": [
+   {
+    "with": "Ginangi",
+    "km": 6.95,
+    "pct": 16.5
+   },
+   {
+    "with": "Abuankol",
+    "km": 1.1,
+    "pct": 5.5
+   },
+   {
+    "with": "Sugulkol",
+    "km": 0.33,
+    "pct": 1.4
+   }
+  ],
+  "join_sep_ha": 0.0,
+  "join_joined_ha": 369.3,
+  "map": "Buatarat_Zone_7B.png",
+  "ready": null,
+  "clan_equivalent": false,
+  "stored": null,
+  "sacred": {
+   "tagged": 0,
+   "internal": 0,
+   "internal_ha": 0.0,
+   "named": []
+  },
+  "field_notes": [],
+  "field_source": null,
+  "river_boundary": false,
+  "gpx": "Buatarat_Zone_7B.gpx",
+  "gpx_gaps": 7,
   "lines_only": false,
   "withhold_area": false
  },
@@ -3603,6 +3672,11 @@
    }
   ],
   "shared_lines": [
+   {
+    "with": "Buatarat",
+    "km": 6.95,
+    "pct": 23.0
+   },
    {
     "with": "Murai (Z7B)",
     "km": 1.51,
@@ -4529,6 +4603,11 @@
     "with": "Marijabimkol",
     "km": 0.4,
     "pct": 1.7
+   },
+   {
+    "with": "Buatarat",
+    "km": 0.33,
+    "pct": 1.4
    }
   ],
   "join_sep_ha": 0.0,

@@ -1,23 +1,23 @@
 {
- "clans": 50,
+ "clans": 51,
  "blocks": 2,
- "stewards": 72,
- "surveys": 52,
- "files": 74,
- "units": 38,
- "tracks": 613,
- "walked_km": 1181.8,
- "boundary_km": 990.3,
+ "stewards": 73,
+ "surveys": 53,
+ "files": 75,
+ "units": 39,
+ "tracks": 617,
+ "walked_km": 1201.9,
+ "boundary_km": 1006.1,
  "surveyed_n": 8,
- "inferred_n": 30,
+ "inferred_n": 31,
  "surveyed_ha": 6911.0,
- "inferred_ha": 24705.0,
- "total_ha": 31616.0,
- "bridge_km": 142.4,
- "outline_km": 636.1,
- "footprint_ha": 27689.0,
+ "inferred_ha": 25074.0,
+ "total_ha": 31986.0,
+ "bridge_km": 150.5,
+ "outline_km": 656.5,
+ "footprint_ha": 28058.0,
  "mca_ha": 213269.0,
- "clans_mapped": 37,
+ "clans_mapped": 38,
  "clans_overlap": 34,
  "clans_overlap_beyond_tol": 29,
  "contested_ha": 3663.0,
@@ -25,7 +25,7 @@
  "overlap_pairs": 50,
  "overlap_pairs_beyond_tol": 32,
  "overlap_tolerance_m": 100.0,
- "clans_multi_parcel": 11,
+ "clans_multi_parcel": 12,
  "multi_parcel": [
   {
    "clan": "Abuankol",
@@ -41,6 +41,11 @@
    "clan": "Borori",
    "parcels": 2,
    "area_ha": 639.8
+  },
+  {
+   "clan": "Buatarat",
+   "parcels": 2,
+   "area_ha": 369.3
   },
   {
    "clan": "Giroiko",
@@ -83,7 +88,7 @@
    "area_ha": 513.1
   }
  ],
- "shared_line_pairs": 113,
+ "shared_line_pairs": 116,
  "clans_with_field_notes": 37,
  "standing_notes": [
   "Large rivers cannot reasonably be walked. Boulders, rapids and steep drops make it physically difficult and unsafe, so a gap that follows one is not a gap anybody should be asked to close on foot.",
@@ -91,13 +96,13 @@
  ],
  "standing_notes_source": "Field advice, 23 August 2026",
  "clans_river_boundary": 1,
- "gpx_clans": 50,
- "gpx_gaps": 169,
- "gpx_gap_km": 264.7,
- "steward_days": 244,
- "field_days": 122,
+ "gpx_clans": 51,
+ "gpx_gaps": 176,
+ "gpx_gap_km": 272.7,
+ "steward_days": 248,
+ "field_days": 126,
  "first_walk": "2025-02-18",
- "last_walk": "2026-10-01",
+ "last_walk": "2026-10-03",
  "zones": [
   {
    "zone": "Zone 2",
@@ -137,12 +142,12 @@
   },
   {
    "zone": "Zone 7B",
-   "clans": 11,
-   "stewards": 18,
-   "surveys": 18,
-   "walked_km": 282.3,
-   "boundary_km": 230.6,
-   "area_ha": 4805.0
+   "clans": 12,
+   "stewards": 19,
+   "surveys": 19,
+   "walked_km": 302.4,
+   "boundary_km": 246.4,
+   "area_ha": 5174.0
   },
   {
    "zone": "Zone 8",
@@ -418,6 +423,14 @@
    "contested_ha": 0.9,
    "beyond_tol_ha": 0.0,
    "pct_contested": 0.2,
+   "pct_beyond_tol": 0.0
+  },
+  {
+   "clan": "Buatarat",
+   "area_ha": 369.3,
+   "contested_ha": 0.0,
+   "beyond_tol_ha": 0.0,
+   "pct_contested": 0.0,
    "pct_beyond_tol": 0.0
   },
   {
@@ -1113,6 +1126,13 @@
    "pct_of_b": 8.7
   },
   {
+   "clan_a": "Buatarat",
+   "clan_b": "Ginangi",
+   "shared_km": 6.95,
+   "pct_of_a": 16.5,
+   "pct_of_b": 23.0
+  },
+  {
    "clan_a": "Manuvoora",
    "clan_b": "Pina Ora",
    "shared_km": 6.95,
@@ -1211,18 +1231,18 @@
    "pct_of_b": 5.3
   },
   {
-   "clan_a": "Murai (Z7B)",
-   "clan_b": "Sugulkol",
-   "shared_km": 2.97,
-   "pct_of_a": 14.1,
-   "pct_of_b": 12.4
-  },
-  {
    "clan_a": "Dusi",
    "clan_b": "Riribudeh",
    "shared_km": 2.97,
    "pct_of_a": 18.4,
    "pct_of_b": 14.7
+  },
+  {
+   "clan_a": "Murai (Z7B)",
+   "clan_b": "Sugulkol",
+   "shared_km": 2.97,
+   "pct_of_a": 14.1,
+   "pct_of_b": 12.4
   },
   {
    "clan_a": "Manang",
@@ -1379,18 +1399,18 @@
    "pct_of_b": 1.6
   },
   {
-   "clan_a": "Binunkol",
-   "clan_b": "Sugulkol",
-   "shared_km": 1.13,
-   "pct_of_a": 6.3,
-   "pct_of_b": 4.4
-  },
-  {
    "clan_a": "Kasaki",
    "clan_b": "Nituri",
    "shared_km": 1.13,
    "pct_of_a": 5.7,
    "pct_of_b": 2.7
+  },
+  {
+   "clan_a": "Binunkol",
+   "clan_b": "Sugulkol",
+   "shared_km": 1.13,
+   "pct_of_a": 6.3,
+   "pct_of_b": 4.4
   },
   {
    "clan_a": "Manoko",
@@ -1405,6 +1425,13 @@
    "shared_km": 1.11,
    "pct_of_a": 3.7,
    "pct_of_b": 4.4
+  },
+  {
+   "clan_a": "Abuankol",
+   "clan_b": "Buatarat",
+   "shared_km": 1.1,
+   "pct_of_a": 3.5,
+   "pct_of_b": 5.5
   },
   {
    "clan_a": "Binunkol",
@@ -1512,6 +1539,13 @@
    "pct_of_b": 1.6
   },
   {
+   "clan_a": "Asingi",
+   "clan_b": "Nituri",
+   "shared_km": 0.62,
+   "pct_of_a": 3.5,
+   "pct_of_b": 1.5
+  },
+  {
    "clan_a": "Gariniko",
    "clan_b": "Nituri",
    "shared_km": 0.62,
@@ -1520,10 +1554,10 @@
   },
   {
    "clan_a": "Asingi",
-   "clan_b": "Nituri",
+   "clan_b": "Murai (Z2)",
    "shared_km": 0.62,
-   "pct_of_a": 3.5,
-   "pct_of_b": 1.5
+   "pct_of_a": 9.6,
+   "pct_of_b": 7.7
   },
   {
    "clan_a": "Murai (Z2)",
@@ -1540,11 +1574,11 @@
    "pct_of_b": 6.4
   },
   {
-   "clan_a": "Asingi",
-   "clan_b": "Murai (Z2)",
-   "shared_km": 0.62,
-   "pct_of_a": 9.6,
-   "pct_of_b": 7.7
+   "clan_a": "Ginangi",
+   "clan_b": "Sugulkol",
+   "shared_km": 0.61,
+   "pct_of_a": 1.4,
+   "pct_of_b": 2.5
   },
   {
    "clan_a": "Gariniko",
@@ -1552,13 +1586,6 @@
    "shared_km": 0.61,
    "pct_of_a": 10.2,
    "pct_of_b": 1.1
-  },
-  {
-   "clan_a": "Ginangi",
-   "clan_b": "Sugulkol",
-   "shared_km": 0.61,
-   "pct_of_a": 1.4,
-   "pct_of_b": 2.5
   },
   {
    "clan_a": "Manuvoora",
@@ -1645,18 +1672,18 @@
    "pct_of_b": 1.7
   },
   {
-   "clan_a": "Abuankol",
-   "clan_b": "Binunkol",
-   "shared_km": 0.4,
-   "pct_of_a": 1.1,
-   "pct_of_b": 2.3
-  },
-  {
    "clan_a": "Binunkol",
    "clan_b": "Marijabimkol",
    "shared_km": 0.4,
    "pct_of_a": 2.2,
    "pct_of_b": 1.8
+  },
+  {
+   "clan_a": "Abuankol",
+   "clan_b": "Binunkol",
+   "shared_km": 0.4,
+   "pct_of_a": 1.1,
+   "pct_of_b": 2.3
   },
   {
    "clan_a": "Asingi",
@@ -1666,17 +1693,17 @@
    "pct_of_b": 6.4
   },
   {
-   "clan_a": "Murai (Z2)",
-   "clan_b": "Zambiko",
-   "shared_km": 0.36,
-   "pct_of_a": 0.4,
-   "pct_of_b": 6.4
-  },
-  {
    "clan_a": "Tuoko",
    "clan_b": "Zambiko",
    "shared_km": 0.36,
    "pct_of_a": 0.6,
+   "pct_of_b": 6.4
+  },
+  {
+   "clan_a": "Murai (Z2)",
+   "clan_b": "Zambiko",
+   "shared_km": 0.36,
+   "pct_of_a": 0.4,
    "pct_of_b": 6.4
   },
   {
@@ -1715,6 +1742,13 @@
    "pct_of_b": 0.1
   },
   {
+   "clan_a": "Buatarat",
+   "clan_b": "Sugulkol",
+   "shared_km": 0.33,
+   "pct_of_a": 1.4,
+   "pct_of_b": 1.4
+  },
+  {
    "clan_a": "Asingi",
    "clan_b": "Tuoko",
    "shared_km": 0.3,
@@ -1751,10 +1785,10 @@
   },
   {
    "clan_a": "Binunkol",
-   "clan_b": "Deari",
+   "clan_b": "Nui",
    "shared_km": 0.19,
    "pct_of_a": 1.0,
-   "pct_of_b": 1.0
+   "pct_of_b": 0.5
   },
   {
    "clan_a": "Marijabimkol",
@@ -1765,10 +1799,10 @@
   },
   {
    "clan_a": "Binunkol",
-   "clan_b": "Nui",
+   "clan_b": "Deari",
    "shared_km": 0.19,
    "pct_of_a": 1.0,
-   "pct_of_b": 0.5
+   "pct_of_b": 1.0
   },
   {
    "clan_a": "Jariji",
@@ -2942,6 +2976,11 @@
    }
   ],
   "unmatched": [
+   {
+    "clan": "Buatarat",
+    "zone": "Zone 7B",
+    "unit": "Buatarat \u2014 Zone 7B"
+   },
    {
     "clan": "Dusi",
     "zone": "Zone 8",

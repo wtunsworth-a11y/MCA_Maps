@@ -4,7 +4,7 @@ What produced the current results. Regenerated on every pipeline run — no date
 
 ## Code
 
-- **Commit:** `50ec62d9b289fe73108786412187a6f2994db513`
+- **Commit:** `bd41e864f04498256494e1bfe2b322f582c86576`
 - **Branch:** `claude/create-maps-86nf12`
 - **Working tree clean:** False
 
@@ -13,7 +13,7 @@ What produced the current results. Regenerated on every pipeline run — no date
 | Component | Version |
 | --- | --- |
 | python | 3.13.18 |
-| platform | Linux-6.18.44-fc-v470-x86_64-with-glibc2.39 |
+| platform | Linux-6.18.44-fc-v1098-x86_64-with-glibc2.39 |
 | geopandas | 1.2.0 |
 | shapely | 2.2.0 |
 | pyogrio | 0.13.0 |
@@ -59,15 +59,15 @@ If a figure changes between runs, compare these digests first: they say immediat
 
 | Measure | Value |
 | --- | --- |
-| surveys | 74 |
-| tracks | 613 |
-| clans | 50 |
-| stewards | 72 |
+| surveys | 75 |
+| tracks | 617 |
+| clans | 51 |
+| stewards | 73 |
 | zones | Zone 2, Zone 3, Zone 6, Zone 7A, Zone 7B, Zone 8, Zone 9 |
-| smoothed_km | 1181.8 |
-| polygons | 38 |
+| smoothed_km | 1201.9 |
+| polygons | 39 |
 | polygons_surveyed | 8 |
-| area_ha_total | 31616.4 |
+| area_ha_total | 31985.7 |
 | area_ha_surveyed | 6911.2 |
 
 ## Data sources

@@ -27,8 +27,12 @@ CACHE_DIR = REPO_ROOT / "data" / "processed" / "extracted"
 OUT_DIR = REPO_ROOT / "output"
 GPKG_PATH = REPO_ROOT / "data" / "processed" / "mca_maps.gpkg"
 
-VECTOR_SUFFIXES = {".shp", ".geojson", ".gpkg", ".kml", ".gml", ".gpx", ".fgb",
-                   ".tab", ".mif"}
+# .kmz is a zipped .kml and the reader opens one directly; it was missing
+# from this list, so a KMZ dropped into data/raw was skipped without a
+# word. Google Earth and Locus both export KMZ by default, so that is how
+# most of the clan recordings arrive.
+VECTOR_SUFFIXES = {".shp", ".geojson", ".gpkg", ".kml", ".kmz", ".gml",
+                   ".gpx", ".fgb", ".tab", ".mif"}
 TABLE_SUFFIXES = {".csv", ".tsv", ".txt"}
 # .json is ambiguous — probed as GeoJSON, skipped quietly if it isn't spatial.
 PROBE_SUFFIXES = {".json"}
