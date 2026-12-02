@@ -400,7 +400,8 @@ def blocks(book: dict, tolerance: float = 10.0) -> dict:
     return where
 
 
-def draw(book: dict, out: Path, near=None, by_block: bool = False):
+def draw(book: dict, out: Path, near=None, by_block: bool = False,
+         only_block: str | None = None):
     """The stored boundary, with every segment carrying its number.
 
     The map and the list have to be the same thing. A reviewer saying
@@ -482,7 +483,22 @@ def draw(book: dict, out: Path, near=None, by_block: bool = False):
     # several parcels can be discussed a parcel at a time. The dash
     # still says what the line is: solid walked, dashed to walk.
     BLOCK_PAINT = ["#1d4ed8", "#047857", "#b45309", "#7c3aed", "#be123c"]
-    grouped = blocks(book) if by_block else {}
+    grouped = blocks(book) if (by_block or only_block) else {}
+    if only_block:
+        keep = {sid for sid, letter in grouped.items()
+                if letter == only_block.upper()}
+        if not keep:
+            raise SystemExit(f"No block {only_block.upper()} in this "
+                             "boundary.")
+        lines = [(seg, line) for seg, line in lines if seg["id"] in keep]
+        grouped = {sid: letter for sid, letter in grouped.items()
+                   if sid in keep}
+        shown = unary_union([line for _seg, line in lines])
+        pad = max(shown.length * 0.04, 150)
+        x0, y0, x1, y1 = shown.bounds
+        window = (x0 - pad, y0 - pad, x1 + pad, y1 + pad)
+        axis.set_xlim(window[0], window[2])
+        axis.set_ylim(window[1], window[3])
     for seg, line in lines:
         look = ("river" if seg["kind"] == "implied"
                 and seg.get("basis") == "river" else seg["kind"])
@@ -685,12 +701,33 @@ def draw(book: dict, out: Path, near=None, by_block: bool = False):
         handles.append(Line2D([0], [0], color="none",
                               label=f"      {seg['id']}  "
                                     f"{seg['length_m']:,.0f} m"))
+    if only_block:
+        # One block, one question. Everything the legend says about the
+        # rest of the boundary is noise here, and a reviewer asked for
+        # one decision at a time.
+        letter = only_block.upper()
+        wanted = (f"Block {letter}", "Where a block stops",
+                  "Walking that would carry", "What is left to walk",
+                  "Walked, but not on the stored line", "Watercourse")
+        handles = [h for h in handles
+                   if any(str(h.get_label()).startswith(w) for w in wanted)]
     axis.legend(handles=handles, loc="upper left", fontsize=9,
                 bbox_to_anchor=(1.01, 1.0), borderaxespad=0, frameon=False)
-    axis.set_title(f"{book['unit']} — the boundary as stored\n"
-                   f"{len(book['segments'])} segments, written down "
-                   f"{book['solved']}; each one edited on its own",
-                   fontsize=12)
+    if only_block:
+        letter = only_block.upper()
+        left = next((metres for who, _c, _j, _g, metres in closures
+                     if who == letter), None)
+        asks = ("closes on its own walking — nothing left"
+                if left is not None and left < 1
+                else f"{left:,.0f} m left to walk" if left is not None
+                else "")
+        axis.set_title(f"{book['unit']} — block {letter}\n{asks}",
+                       fontsize=13)
+    else:
+        axis.set_title(f"{book['unit']} — the boundary as stored\n"
+                       f"{len(book['segments'])} segments, written down "
+                       f"{book['solved']}; each one edited on its own",
+                       fontsize=12)
     span = window[2] - window[0]
     bar = 1000 if span > 4000 else 500
     bx = window[0] + span * 0.05
@@ -1012,6 +1049,9 @@ def main(argv: list[str] | None = None) -> int:
                         choices=["walked", "implied", "drawn"],
                         help="with --kind: walked, implied or drawn")
     parser.add_argument("--note", default="")
+    parser.add_argument("--block", dest="only_block", metavar="LETTER",
+                        help="draw one block on its own, framed on it, "
+                             "with nothing else in the way")
     parser.add_argument("--by-block", action="store_true",
                         help="colour each connected block of the boundary "
                              "separately, for a clan holding several "
@@ -1194,7 +1234,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.map_to:
-        print(f"Wrote {draw(book, args.map_to, args.near, args.by_block)}")
+        print(f"Wrote {draw(book, args.map_to, args.near, args.by_block, args.only_block)}")
         return 0
 
     if args.gpx:
