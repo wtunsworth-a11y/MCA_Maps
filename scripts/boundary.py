@@ -364,7 +364,43 @@ def to_gpx(book: dict, only_drawn: bool = False) -> str:
     return "\n".join(out)
 
 
-def draw(book: dict, out: Path, near=None):
+def blocks(book: dict, tolerance: float = 10.0) -> dict:
+    """Which connected block of walking each segment belongs to.
+
+    A clan can hold its land in several separate parcels. Where it does,
+    the segments fall into groups that touch each other and touch
+    nothing else, and talking about "the ring" is talking about the
+    wrong thing. This gives each group a letter so a block can be named
+    out loud: Butarat's three are A, B and C.
+    """
+    import networkx as nx
+    places: list = []
+
+    def node(point):
+        for index, where in enumerate(places):
+            if Point(where).distance(Point(point)) <= tolerance:
+                return index
+        places.append(point)
+        return len(places) - 1
+
+    graph = nx.Graph()
+    for seg in book["segments"]:
+        line = shapely_wkt.loads(seg["wkt"])
+        if not line.length:
+            continue
+        graph.add_edge(node(line.coords[0][:2]), node(line.coords[-1][:2]),
+                       seg=seg["id"])
+    groups = sorted(nx.connected_components(graph),
+                    key=lambda part: -len(part))
+    where = {}
+    for index, part in enumerate(groups):
+        letter = chr(ord("A") + index)
+        for a, b, data in graph.edges(part, data=True):
+            where[data["seg"]] = letter
+    return where
+
+
+def draw(book: dict, out: Path, near=None, by_block: bool = False):
     """The stored boundary, with every segment carrying its number.
 
     The map and the list have to be the same thing. A reviewer saying
@@ -442,10 +478,19 @@ def draw(book: dict, out: Path, near=None):
              "implied": ("#f59e0b", 3.0, (0, (7, 2))),
              "river": ("#0284c7", 3.0, (0, (7, 2))),
              "drawn": ("#db2777", 2.8, (0, (5, 3)))}
+    # One colour per block when asked for, so that a clan holding
+    # several parcels can be discussed a parcel at a time. The dash
+    # still says what the line is: solid walked, dashed to walk.
+    BLOCK_PAINT = ["#1d4ed8", "#047857", "#b45309", "#7c3aed", "#be123c"]
+    grouped = blocks(book) if by_block else {}
     for seg, line in lines:
         look = ("river" if seg["kind"] == "implied"
                 and seg.get("basis") == "river" else seg["kind"])
         colour, width, dash = paint.get(look, paint["drawn"])
+        if grouped:
+            letter = grouped.get(seg["id"], "A")
+            colour = BLOCK_PAINT[(ord(letter) - ord("A")) % len(BLOCK_PAINT)]
+            width = 2.4 if seg["kind"] == "walked" else 3.0
         axis.plot(*line.xy, color=colour, lw=width, linestyle=dash,
                   zorder=5 if seg["kind"] == "walked" else 6)
     step = (window[2] - window[0]) * 0.035
@@ -495,6 +540,9 @@ def draw(book: dict, out: Path, near=None):
         colour = paint.get("river" if seg["kind"] == "implied"
                            and seg.get("basis") == "river" else seg["kind"],
                            paint["drawn"])[0]
+        if grouped:
+            letter = grouped.get(seg["id"], "A")
+            colour = BLOCK_PAINT[(ord(letter) - ord("A")) % len(BLOCK_PAINT)]
         axis.annotate(seg["id"], (middle.x, middle.y),
                       xytext=(spot.x, spot.y), fontsize=9.5,
                       fontweight="bold", color="white", ha="center",
@@ -540,6 +588,23 @@ def draw(book: dict, out: Path, near=None):
         Line2D([0], [0], color="#db2777", lw=2.8, linestyle=(0, (5, 3)),
                label=f"Still to walk — {drawn / 1000:.2f} km"),
     ]
+    if grouped:
+        tally: dict = {}
+        for seg in book["segments"]:
+            letter = grouped.get(seg["id"], "A")
+            row = tally.setdefault(letter, {"walked": 0.0, "drawn": 0.0,
+                                            "segments": 0})
+            row["segments"] += 1
+            row["walked" if seg["kind"] == "walked" else "drawn"] \
+                += seg["length_m"]
+        for letter in sorted(tally):
+            row = tally[letter]
+            colour = BLOCK_PAINT[(ord(letter) - ord("A")) % len(BLOCK_PAINT)]
+            handles.append(Line2D(
+                [0], [0], color=colour, lw=3.0,
+                label=f"Block {letter} — {row['segments']} segments, "
+                      f"{row['walked']/1000:.2f} km walked, "
+                      f"{row['drawn']/1000:.2f} km to close"))
     handles.append(Line2D([0], [0], color="#7dd3fc", lw=1.1,
                           label="Watercourse, from the terrain model"))
     if missed > 50:
@@ -890,6 +955,10 @@ def main(argv: list[str] | None = None) -> int:
                         choices=["walked", "implied", "drawn"],
                         help="with --kind: walked, implied or drawn")
     parser.add_argument("--note", default="")
+    parser.add_argument("--by-block", action="store_true",
+                        help="colour each connected block of the boundary "
+                             "separately, for a clan holding several "
+                             "parcels")
     parser.add_argument("--map", dest="map_to", type=Path,
                         help="draw the stored boundary, segments numbered")
     parser.add_argument("--gpx", type=Path,
@@ -1068,7 +1137,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.map_to:
-        print(f"Wrote {draw(book, args.map_to, args.near)}")
+        print(f"Wrote {draw(book, args.map_to, args.near, args.by_block)}")
         return 0
 
     if args.gpx:
