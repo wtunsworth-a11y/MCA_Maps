@@ -493,6 +493,53 @@ def draw(book: dict, out: Path, near=None, by_block: bool = False):
             width = 2.4 if seg["kind"] == "walked" else 3.0
         axis.plot(*line.xy, color=colour, lw=width, linestyle=dash,
                   zorder=5 if seg["kind"] == "walked" else 6)
+    # What it would take to close each block, drawn rather than said.
+    # A free end is where a block stops; the route is the walking that
+    # could carry it to its other end; the break is what is left after
+    # that, and is the only ground anyone has to go and walk.
+    closures: list = []
+    if grouped and every:
+        import realgap
+        from collections import defaultdict
+        held = defaultdict(list)
+        for sid, letter in grouped.items():
+            held[letter].append(sid)
+        for letter in sorted(held):
+            spots = []
+            for sid in held[letter]:
+                piece = shapely_wkt.loads(
+                    [x for x in book["segments"] if x["id"] == sid][0]["wkt"])
+                spots += [Point(piece.coords[0]), Point(piece.coords[-1])]
+            loose = [q for i, q in enumerate(spots)
+                     if not any(q.distance(r) <= 10
+                                for j, r in enumerate(spots) if j != i)]
+            if len(loose) != 2:
+                continue
+            colour = BLOCK_PAINT[(ord(letter) - ord("A")) % len(BLOCK_PAINT)]
+            gpd.GeoSeries(loose, crs=dataio.METRIC_CRS).plot(
+                ax=axis, color="white", edgecolor=colour, markersize=130,
+                linewidth=2.6, zorder=9)
+            join = LineString([loose[0], loose[1]])
+            got = realgap.real_gap(every, join)
+            if got:
+                for piece, kind in got["route"]:
+                    axis.plot(*piece.xy,
+                              color=colour if kind == "walked" else "#dc2626",
+                              lw=3.2 if kind == "walked" else 4.0,
+                              linestyle=(0, (2, 2)) if kind == "walked" else "-",
+                              zorder=7)
+                left = got["break_m"]
+            else:
+                axis.plot(*join.xy, color="#dc2626", lw=4.0, zorder=7)
+                left = join.length
+            closures.append((letter, colour, join.length, got, left))
+            middle = join.interpolate(0.5, normalized=True)
+            axis.annotate(f"{letter}: {left:,.0f} m to walk",
+                          (middle.x, middle.y), fontsize=10,
+                          fontweight="bold", color="#7f1d1d", ha="center",
+                          zorder=11,
+                          bbox=dict(boxstyle="round,pad=0.3", fc="white",
+                                    ec=colour, lw=1.4, alpha=0.95))
     step = (window[2] - window[0]) * 0.035
     # Labels have to clear each other as well as the lines. s16 and s12
     # are 60 m apart on Ambunkol and one marker sat on top of the other,
@@ -605,6 +652,16 @@ def draw(book: dict, out: Path, near=None, by_block: bool = False):
                 label=f"Block {letter} — {row['segments']} segments, "
                       f"{row['walked']/1000:.2f} km walked, "
                       f"{row['drawn']/1000:.2f} km to close"))
+    if closures:
+        handles.append(Line2D([0], [0], color="#111827", lw=0,
+                              marker="o", markerfacecolor="white",
+                              markeredgecolor="#111827", markersize=11,
+                              label="Where a block stops — its two free ends"))
+        handles.append(Line2D([0], [0], color="#475569", lw=3.2,
+                              linestyle=(0, (2, 2)),
+                              label="Walking that would carry it round"))
+        handles.append(Line2D([0], [0], color="#dc2626", lw=4.0,
+                              label="What is left to walk after that"))
     handles.append(Line2D([0], [0], color="#7dd3fc", lw=1.1,
                           label="Watercourse, from the terrain model"))
     if missed > 50:
