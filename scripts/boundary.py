@@ -532,14 +532,10 @@ def draw(book: dict, out: Path, near=None, by_block: bool = False):
             else:
                 axis.plot(*join.xy, color="#dc2626", lw=4.0, zorder=7)
                 left = join.length
+            # The number goes in the legend, not over the ground it
+            # describes: a box at the midpoint of a join sits exactly on
+            # the break it is naming.
             closures.append((letter, colour, join.length, got, left))
-            middle = join.interpolate(0.5, normalized=True)
-            axis.annotate(f"{letter}: {left:,.0f} m to walk",
-                          (middle.x, middle.y), fontsize=10,
-                          fontweight="bold", color="#7f1d1d", ha="center",
-                          zorder=11,
-                          bbox=dict(boxstyle="round,pad=0.3", fc="white",
-                                    ec=colour, lw=1.4, alpha=0.95))
     step = (window[2] - window[0]) * 0.035
     # Labels have to clear each other as well as the lines. s16 and s12
     # are 60 m apart on Ambunkol and one marker sat on top of the other,
@@ -644,14 +640,18 @@ def draw(book: dict, out: Path, near=None, by_block: bool = False):
             row["segments"] += 1
             row["walked" if seg["kind"] == "walked" else "drawn"] \
                 += seg["length_m"]
+        left_in = {letter: left for letter, _c, _j, _g, left in closures}
         for letter in sorted(tally):
             row = tally[letter]
             colour = BLOCK_PAINT[(ord(letter) - ord("A")) % len(BLOCK_PAINT)]
-            handles.append(Line2D(
-                [0], [0], color=colour, lw=3.0,
-                label=f"Block {letter} — {row['segments']} segments, "
-                      f"{row['walked']/1000:.2f} km walked, "
-                      f"{row['drawn']/1000:.2f} km to close"))
+            says = (f"Block {letter} — {row['segments']} segments, "
+                    f"{row['walked']/1000:.2f} km walked")
+            if letter in left_in:
+                metres = left_in[letter]
+                says += ("; closes on the walking" if metres < 1
+                         else f"; {metres:,.0f} m left to walk")
+            handles.append(Line2D([0], [0], color=colour, lw=3.0,
+                                  label=says))
     if closures:
         handles.append(Line2D([0], [0], color="#111827", lw=0,
                               marker="o", markerfacecolor="white",
