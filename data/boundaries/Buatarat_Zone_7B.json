@@ -136,6 +136,17 @@
    "history": [
     "written down from the first solve, 2026-12-01"
    ]
+  },
+  {
+   "id": "s4",
+   "ring": 0,
+   "kind": "implied",
+   "steward": "",
+   "length_m": 33.7,
+   "wkt": "LINESTRING (654093.7817946698 8992033.815898815, 654122.8754537515 8992050.763304362)",
+   "history": [
+    "2026-12-04: added — the reviewer: close the 32 m gap on block B. Ishmael Georgeking's walking runs within 30 m of both ends; the recording stopped and restarted, the walking did not."
+   ]
   }
  ]
 }
