@@ -4,7 +4,7 @@ What produced the current results. Regenerated on every pipeline run — no date
 
 ## Code
 
-- **Commit:** `bd41e864f04498256494e1bfe2b322f582c86576`
+- **Commit:** `f0c2d7bb05acb685ce06f0181fae32a90fe818e4`
 - **Branch:** `claude/create-maps-86nf12`
 - **Working tree clean:** False
 
@@ -13,15 +13,15 @@ What produced the current results. Regenerated on every pipeline run — no date
 | Component | Version |
 | --- | --- |
 | python | 3.13.18 |
-| platform | Linux-6.18.44-fc-v1098-x86_64-with-glibc2.39 |
-| geopandas | 1.2.0 |
+| platform | Linux-6.18.44-fc-v1362-x86_64-with-glibc2.39 |
+| geopandas | 1.2.1 |
 | shapely | 2.2.0 |
 | pyogrio | 0.13.0 |
 | rasterio | 1.5.2 |
 | numpy | 2.5.3 |
 | pandas | 3.0.5 |
 | matplotlib | 3.11.2 |
-| folium | 0.20.0 |
+| folium | 1.0.0 |
 | contextily | 1.7.1 |
 | geos | 3.14.1 |
 | gdal | 3.12.2 |

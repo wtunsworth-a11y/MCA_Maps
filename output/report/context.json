@@ -1,9 +1,9 @@
 {
  "version": "1.22",
  "changes": [],
- "date": "2026-12-01",
- "date_long": "1 December 2026",
- "commit": "bd41e86",
+ "date": "2026-12-08",
+ "date_long": "8 December 2026",
+ "commit": "f0c2d7b",
  "overlap_tolerance_m": 100.0,
  "smoothing_spacing_m": 20,
  "clip_distance_km": 10,

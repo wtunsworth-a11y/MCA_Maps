@@ -469,7 +469,7 @@ def draw(book: dict, out: Path, near=None, by_block: bool = False,
         if missed > 50:
             gpd.GeoSeries([off], crs=dataio.METRIC_CRS).plot(
                 ax=axis, color="#0d9488", linewidth=2.0, zorder=1.8)
-    if land is not None:
+    if land is not None and not only_block:
         gpd.GeoSeries([land], crs=dataio.METRIC_CRS).plot(
             ax=axis, color="#1d4ed8", alpha=0.13, edgecolor="none", zorder=2)
     # A line implied because it follows a watercourse is a different
@@ -650,7 +650,9 @@ def draw(book: dict, out: Path, near=None, by_block: bool = False,
     if grouped:
         tally: dict = {}
         for seg in book["segments"]:
-            letter = grouped.get(seg["id"], "A")
+            letter = grouped.get(seg["id"])
+            if letter is None:
+                continue  # a block this map is not drawing
             row = tally.setdefault(letter, {"walked": 0.0, "drawn": 0.0,
                                             "segments": 0})
             row["segments"] += 1

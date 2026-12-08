@@ -3562,16 +3562,16 @@
    }
   ],
   "n_stewards": 1,
-  "walked_km": 20.11,
+  "walked_km": 14.33,
   "spur_km": 4.32,
   "status": "open",
   "chains": 8,
-  "gap_km": 8.08,
-  "gap_pct": 43.1,
-  "area_ha": 369.3,
+  "gap_km": 0.61,
+  "gap_pct": 4.3,
+  "area_ha": 77.4,
   "basis": "implied",
   "parcels": 2,
-  "bridges": 8,
+  "bridges": null,
   "overlaps": [],
   "shared_lines": [
    {
@@ -3595,7 +3595,16 @@
   "map": "Buatarat_Zone_7B.png",
   "ready": null,
   "clan_equivalent": false,
-  "stored": null,
+  "stored": {
+   "segments": 12,
+   "walked_km": 14.33,
+   "drawn_km": 0.61,
+   "implied_km": 0.03,
+   "river_km": 0.0,
+   "area_ha": 77.4,
+   "closed": true,
+   "written": "2026-12-01"
+  },
   "sacred": {
    "tagged": 0,
    "internal": 0,
