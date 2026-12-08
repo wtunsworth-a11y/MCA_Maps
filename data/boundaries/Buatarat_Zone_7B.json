@@ -74,12 +74,13 @@
   {
    "id": "s10",
    "ring": 1,
-   "kind": "drawn",
+   "kind": "implied",
    "steward": "",
    "length_m": 25.0,
    "wkt": "LINESTRING (650686.9272682776 8993450.580930442, 650663.7381174163 8993459.946298964)",
    "history": [
-    "written down from the first solve, 2026-12-01"
+    "written down from the first solve, 2026-12-01",
+    "2026-12-08: was drawn, now implied — the reviewer: 25 m is not a gap. It lies entirely on ground Ishmael Georgeking walked — the recording stopped and restarted, the walking did not."
    ]
   },
   {
