@@ -119,12 +119,13 @@
   {
    "id": "s14",
    "ring": 1,
-   "kind": "drawn",
+   "kind": "implied",
    "steward": "",
    "length_m": 30.0,
    "wkt": "LINESTRING (653176.5791874795 8992786.125424044, 653166.1931178046 8992757.969198909)",
    "history": [
-    "written down from the first solve, 2026-12-01"
+    "written down from the first solve, 2026-12-01",
+    "2026-12-08: was drawn, now implied — the reviewer: 30 m is not a gap in the line."
    ]
   },
   {
