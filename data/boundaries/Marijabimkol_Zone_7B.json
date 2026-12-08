@@ -52,12 +52,13 @@
   {
    "id": "s4",
    "ring": 0,
-   "kind": "drawn",
+   "kind": "implied",
    "steward": "",
    "length_m": 30.0,
    "wkt": "LINESTRING (648741.6822516908 8988716.024441715, 648771.6262131504 8988717.867863301)",
    "history": [
-    "written down from the first solve, 2026-10-15"
+    "written down from the first solve, 2026-10-15",
+    "2026-12-08: was drawn, now implied — the reviewer, 2026-12-08: a short break lying on walked ground is not a gap; it is implied. Applied to the seven such segments at once, the whole class shown at the time and no borderline case among them."
    ]
   },
   {

@@ -52,12 +52,13 @@
   {
    "id": "s4",
    "ring": 0,
-   "kind": "drawn",
+   "kind": "implied",
    "steward": "",
    "length_m": 25.0,
    "wkt": "LINESTRING (654701.070200891 8992339.141956365, 654717.6102450843 8992320.376726126)",
    "history": [
-    "written down from the first solve, 2026-10-16"
+    "written down from the first solve, 2026-10-16",
+    "2026-12-08: was drawn, now implied — the reviewer, 2026-12-08: a short break lying on walked ground is not a gap; it is implied. Applied to the seven such segments at once."
    ]
   },
   {
@@ -74,12 +75,13 @@
   {
    "id": "s6",
    "ring": 0,
-   "kind": "drawn",
+   "kind": "implied",
    "steward": "",
    "length_m": 25.0,
    "wkt": "LINESTRING (654864.4289539923 8991849.873879341, 654841.812710803 8991839.186855815)",
    "history": [
-    "written down from the first solve, 2026-10-16"
+    "written down from the first solve, 2026-10-16",
+    "2026-12-08: was drawn, now implied — the reviewer, 2026-12-08: a short break lying on walked ground is not a gap; it is implied. Applied to the seven such segments at once."
    ]
   },
   {

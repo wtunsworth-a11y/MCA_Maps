@@ -65,14 +65,15 @@
   {
    "id": "s13",
    "ring": 0,
-   "kind": "drawn",
+   "kind": "implied",
    "steward": "",
    "length_m": 25.8,
    "wkt": "LINESTRING (654549 8993869, 654545.2911046979 8993843.487168241)",
    "history": [
     "2026-10-15: added — the southern loop the reviewer highlighted: walked track running from s12 round to s9",
     "2026-10-15: was 61 m drawn — it ran from the node s10 and s12 share and bypassed s12. Brought to s12's other end: 26 m instead of 61, and s12 is in the ring",
-    "2026-10-15: its end moved 1 m onto s14, which it had stopped short of"
+    "2026-10-15: its end moved 1 m onto s14, which it had stopped short of",
+    "2026-12-08: was drawn, now implied — the reviewer, 2026-12-08: a short break lying on walked ground is not a gap; it is implied. Applied to the seven such segments at once, the whole class shown at the time and no borderline case among them."
    ]
   },
   {
@@ -89,12 +90,13 @@
   {
    "id": "s15",
    "ring": 0,
-   "kind": "drawn",
+   "kind": "implied",
    "steward": "",
    "length_m": 5.8,
    "wkt": "LINESTRING (654242.2780707376 8993653.202626187, 654237.509806829 8993656.583079046)",
    "history": [
-    "2026-10-15: added — the southern loop the reviewer highlighted: walked track running from s12 round to s9"
+    "2026-10-15: added — the southern loop the reviewer highlighted: walked track running from s12 round to s9",
+    "2026-12-08: was drawn, now implied — the reviewer, 2026-12-08: a short break lying on walked ground is not a gap; it is implied. Applied to the seven such segments at once, the whole class shown at the time and no borderline case among them."
    ]
   },
   {
@@ -111,12 +113,13 @@
   {
    "id": "s17",
    "ring": 0,
-   "kind": "drawn",
+   "kind": "implied",
    "steward": "",
    "length_m": 33.9,
    "wkt": "LINESTRING (656107.056045025 8993695.66983943, 656141.0003270948 8993695.289996518)",
    "history": [
-    "2026-10-15: added — the southern loop the reviewer highlighted: walked track running from s12 round to s9"
+    "2026-10-15: added — the southern loop the reviewer highlighted: walked track running from s12 round to s9",
+    "2026-12-08: was drawn, now implied — the reviewer, 2026-12-08: a short break lying on walked ground is not a gap; it is implied. Applied to the seven such segments at once, the whole class shown at the time and no borderline case among them."
    ]
   }
  ]
